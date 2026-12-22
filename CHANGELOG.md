@@ -5,6 +5,7 @@ All notable changes to this Claude plugin will be documented here.
 ## [Unreleased]
 
 ### Added
+- Pull request CI validates all plugin manifest JSON, skill frontmatter, and eval case coverage
 - GitHub Actions release workflow: pushing a `vX.Y.Z` tag validates plugin manifest versions and publishes a GitHub Release with notes from the matching changelog section
 
 - Codex support: a Codex plugin manifest (`.codex-plugin/plugin.json`, version 0.5.0, same name, description, author, links, license, and keywords as `.claude-plugin/plugin.json`) and a repo marketplace (`.agents/plugins/marketplace.json`), plus Codex install steps in the README. Thanks to @rforgeon, whose #3 first added these
