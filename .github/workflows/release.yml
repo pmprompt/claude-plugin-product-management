@@ -1,0 +1,68 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate version and extract release notes
+        id: release
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          tag = os.environ["TAG"]
+          match = re.fullmatch(r"v(\d+\.\d+\.\d+)", tag)
+          if not match:
+              raise SystemExit(f"Expected a semantic version tag like v1.2.3, got {tag!r}")
+          version = match.group(1)
+
+          manifest_paths = [
+              ".claude-plugin/plugin.json",
+              ".claude-plugin/marketplace.json",
+              ".codex-plugin/plugin.json",
+          ]
+          for name in manifest_paths:
+              data = json.loads(Path(name).read_text())
+              actual = data.get("version") or data.get("metadata", {}).get("version")
+              if actual != version:
+                  raise SystemExit(f"{name} has version {actual!r}; expected {version!r}")
+
+          changelog = Path("CHANGELOG.md").read_text()
+          section = re.search(
+              rf"(?ms)^## \[{re.escape(version)}\](?:[^\n]*)\n(.*?)(?=^## \[|\Z)",
+              changelog,
+          )
+          if not section:
+              raise SystemExit(f"CHANGELOG.md has no section for [{version}]")
+          notes = section.group(1).strip()
+          if not notes:
+              raise SystemExit(f"CHANGELOG.md section for [{version}] is empty")
+
+          output = Path(os.environ["GITHUB_OUTPUT"])
+          output.write_text(f"version={version}\n")
+          Path(os.environ["RUNNER_TEMP"], "release-notes.md").write_text(notes + "\n")
+          PY
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            --title "$GITHUB_REF_NAME" \
+            --notes-file "$RUNNER_TEMP/release-notes.md"
