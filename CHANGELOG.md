@@ -4,12 +4,21 @@ All notable changes to this Claude plugin will be documented here.
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-22
+
 ### Added
-- Pull request CI validates all plugin manifest JSON, skill frontmatter, and eval case coverage
+- `/pmprompt:review-spec` checks a brief, ticket, PRD, or prototype for gaps that could change what engineering builds, with evidence and a handoff verdict.
+- Claude Code behavior evals for conflicting requirements, ready specs, sparse PRD inputs, and unrelated requests.
+- Pull request CI validates plugin manifests, skill frontmatter, and eval case coverage.
 - GitHub Actions release workflow: pushing a `vX.Y.Z` tag validates plugin manifest versions and publishes a GitHub Release with notes from the matching changelog section
 
-- Codex support: a Codex plugin manifest (`.codex-plugin/plugin.json`, version 0.5.0, same name, description, author, links, license, and keywords as `.claude-plugin/plugin.json`) and a repo marketplace (`.agents/plugins/marketplace.json`), plus Codex install steps in the README. Thanks to @rforgeon, whose #3 first added these
-- `evals/product-management/`: 35 harness-neutral eval cases covering all 30 skills, a scoring rubric with pass/fail rules, and `check_cases.py` to check that every skill has a case. Builds on the eval format from @rforgeon's #3
+- Codex support through `.codex-plugin/plugin.json` and the repository marketplace in `.agents/plugins/marketplace.json`. Thanks to @rforgeon, whose #3 first added these.
+- Harness-neutral product management evals, a scoring rubric, and a coverage check in `evals/product-management/`. Builds on the eval format from @rforgeon's #3.
+
+### Changed
+- `prd-writer` and `/pmprompt:write-prd` distinguish requirements from implementation suggestions and leave unsupported dates, targets, and decisions open.
+- `stakeholder-update-generator` compares current evidence with the prior update and distinguishes confirmed progress from expected benefits, unresolved decisions, and commitments.
+- The README has separate install and first-run instructions for Claude Code, Cowork, and Codex.
 
 ## [0.5.0] - 2026-10-21
 
