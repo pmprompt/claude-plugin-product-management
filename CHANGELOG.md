@@ -9,6 +9,7 @@ All notable changes to this Claude plugin will be documented here.
 ### Added
 - `/pmprompt:review-spec` checks a brief, ticket, PRD, or prototype for gaps that could change what engineering builds, with evidence and a handoff verdict.
 - Claude Code behavior evals for conflicting requirements, ready specs, sparse PRD inputs, and unrelated requests.
+- Pull request CI validates plugin manifests, skill frontmatter, and eval case coverage.
 - GitHub Actions release workflow: pushing a `vX.Y.Z` tag validates plugin manifest versions and publishes a GitHub Release with notes from the matching changelog section
 
 - Codex support through `.codex-plugin/plugin.json` and the repository marketplace in `.agents/plugins/marketplace.json`. Thanks to @rforgeon, whose #3 first added these.
