@@ -1,13 +1,12 @@
-# Claude plugin for product managers
+# PM Prompt plugin for product managers
 
-A free / open source **Claude plugin for product managers**.
+A free, open-source product management plugin for Claude Code, Cowork, and Codex.
+
+**Try it first:** Attach a brief, ticket, or prototype and ask, “Is this ready for engineering? Show me what’s still undecided and what can proceed.” In Claude, use `/pmprompt:review-spec`; in Codex, ask for the PM Prompt `review-spec` skill. The review works without a PM Prompt account or connected tracker.
+
+For example, if a ticket says only admins can invite teammates but the prototype shows Invite to everyone, the review flags the permission decision, cites both sources, and tells engineering which agreed work can start.
 
 Start here: https://pmprompt.com/claude-product-management-plugin
-
-It works with:
-- **Claude plugins** (directory): https://claude.com/plugins
-- **Cowork plugins**: https://claude.com/blog/cowork-plugins
-- **Claude Code** (terminal)
 
 Links:
 - Learn more: https://pmprompt.com/claude-product-management-plugin
@@ -32,7 +31,28 @@ Once installed, these skills show up under the `pmprompt` namespace:
 
 ## Install
 
-### Option 1: Install skills directly (skills.sh / Skills CLI)
+### Claude Code
+
+Inside a Claude Code session (v2.1.275 or later):
+
+```text
+/plugin install pmprompt --marketplace pmprompt/claude-plugin-product-management
+```
+
+Or add the marketplace and install separately:
+
+```text
+/plugin marketplace add pmprompt/claude-plugin-product-management
+/plugin install pmprompt@pmprompt-skills
+```
+
+Run `/reload-plugins`, then try `/pmprompt:review-spec` with a brief or ticket.
+
+### Cowork
+
+In [Claude Plugins](https://claude.com/plugins), choose **Add → Add marketplace**, enter `pmprompt/claude-plugin-product-management`, and add **pmprompt** from that marketplace. Start a new Cowork task with your brief and ask PM Prompt to review it before engineering starts.
+
+### Skills CLI
 
 If you just want the **skills**, you can install them directly via the Skills CLI:
 
@@ -42,7 +62,7 @@ npx skills add pmprompt/claude-plugin-product-management
 
 Browse the directory: https://skills.sh
 
-### Option 2: Claude Code (local dev / from GitHub)
+### Claude Code local development
 
 ```bash
 git clone https://github.com/pmprompt/claude-plugin-product-management.git
@@ -50,23 +70,18 @@ cd claude-plugin-product-management
 claude --plugin-dir .
 ```
 
-Then run any skill:
+Then try `/pmprompt:review-spec`.
 
-- `/pmprompt:feature-prioritization-assistant`
-- `/pmprompt:positioning-canvas`
+### Codex
 
-### Option 3: Codex
-
-This repository includes Codex plugin metadata (`.codex-plugin/plugin.json` and `.agents/plugins/marketplace.json`) for the same PM skills. Add the marketplace, then install the plugin:
+On a Codex CLI version with `codex plugin add`, run:
 
 ```bash
 codex plugin marketplace add pmprompt/claude-plugin-product-management
 codex plugin add pmprompt@pmprompt-skills
 ```
 
-Or, after adding the marketplace, install **pmprompt** from the Codex Plugins UI. Codex also turns the workflow commands in `commands/` into skills.
-
-To try a local checkout instead, run `codex plugin marketplace add .` from the repo root.
+You can also install **pmprompt** from the added marketplace in the ChatGPT desktop app’s **Plugins** UI. Start a new Codex conversation and ask for the `review-spec` skill. For a local checkout, use `codex plugin marketplace add .` from the repo root before installing.
 
 ## Skills included
 
@@ -75,6 +90,7 @@ To try a local checkout instead, run `codex plugin marketplace add .` from the r
 | [ab-test-designer](skills/ab-test-designer/) | Design robust A/B test experiments. Use when testing a new feature, validating a hypothesis, or optimizing conversion rates. |
 | [agent-spec-generator](skills/agent-spec-generator/) | Write a production-ready spec for an AI agent: scope, tools and permissions, autonomy levels, stop rules, escalation, failure modes, evals, and rollout. Use when you are about to build, buy, or expand an AI agent. |
 | [ai-ship-bar](skills/ai-ship-bar/) | Define a measurable quality bar for shipping an AI feature: task completion, precision and recall, p95 latency, cost per successful request, eval set design, sign-off, regression gates, and post-launch monitoring. |
+| [breadboarding](skills/breadboarding/) | Map the screens, actions, and connections in a proposed flow before designing its visuals. |
 | [competitive-analysis-framework](skills/competitive-analysis-framework/) | Create detailed competitive analysis and positioning. Use when launching a new product, planning positioning, or identifying differentiation opportunities. |
 | [design-sprint](skills/design-sprint/) | Use when asked to "run a design sprint", "5-day sprint", "prototype in a week", "test ideas before building", or "Jake Knapp sprint". Helps teams go from problem to tested prototype in five days. The Design Sprint framework (created by Jake Knapp at Google Ventures) compresses months of work into one focused week. |
 | [feature-prioritization-assistant](skills/feature-prioritization-assistant/) | Calculate RICE scores and prioritize features systematically. Use when building your product roadmap and need to make data-driven prioritization decisions. |
@@ -88,35 +104,20 @@ To try a local checkout instead, run `codex plugin marketplace add .` from the r
 | [opportunity-solution-trees](skills/opportunity-solution-trees/) | Use when asked to "opportunity solution tree", "OST", "Teresa Torres", "map customer opportunities to outcomes", "structure discovery around opportunities", or "compare solutions for a customer need". Helps product teams connect outcomes to customer opportunities and test solutions with Opportunity Solution Trees (created by Teresa Torres). |
 | [pmf-survey](skills/pmf-survey/) | Use when asked to "PMF survey", "measure product-market fit", "40% rule", "Sean Ellis test", "Rahul Vohra method", or "how disappointed would you be". Helps quantify product-market fit and systematically improve it. The PMF Survey framework (created by Sean Ellis, popularized by Rahul Vohra at Superhuman) measures how disappointed users would be without your product and turns that data into a roadmap. |
 | [positioning-canvas](skills/positioning-canvas/) | Use when asked to "position my product", "positioning canvas", "differentiate from competitors", "figure out our category", "repositioning", or "why customers should pick us". Helps define competitive alternatives, differentiated value, target customers, and market category. April Dunford's positioning framework from "Obviously Awesome" makes your product's value obvious to the right customers. |
-| [prd-writer](skills/prd-writer/) | Generate comprehensive product requirements documents. Use when starting a new feature or product initiative and need structured documentation. |
+| [prd-writer](skills/prd-writer/) | Draft a PRD from a feature idea or existing evidence, with scope, acceptance criteria, and open decisions. |
 | [product-led-growth](skills/product-led-growth/) | Use when asked about "product-led growth", "PLG strategy", "self-serve growth", "freemium model", "free trial design", "product-led sales", "PQL", or "bottoms-up growth". Helps design and optimize product-led growth motions where the product drives acquisition, activation, and monetization. Based on frameworks from Elena Verna and Hila Qu. |
 | [product-led-seo](skills/product-led-seo/) | Use when asked to "product-led SEO", "programmatic SEO", "build programmatic pages", "organic acquisition for product", "decide if SEO is worth it", or "optimize for AI search". Helps evaluate whether SEO fits your business model and how to approach it as a product, not just marketing. The Product-Led SEO framework (created by Eli Schwartz) treats SEO as building products for search users. |
 | [radical-candor](skills/radical-candor/) | Use when asked to "radical candor", "give feedback that cares", "have a difficult conversation", "challenge directly", "manage performance issues", or "give praise that lands". Helps deliver direct feedback while showing you care. The Radical Candor framework (created by Kim Scott) teaches how to challenge directly while caring personally. |
+| [review-spec](skills/review-spec/) | Review a brief, ticket, PRD, or prototype for gaps that could change what engineering builds. |
 | [seven-powers](skills/seven-powers/) | Use when asked to "7 Powers", "build a competitive moat", "analyze defensibility", "find sustainable advantage", "economic moats", or "Hamilton Helmer framework". Helps identify durable competitive advantages. The 7 Powers framework (created by Hamilton Helmer) reveals the economic structures that protect business value from competition. |
 | [shape-up](skills/shape-up/) | Use when asked to "shape up", "run a shaping session", "set an appetite", "scope a project without estimates", "betting table", or "ship in fixed cycles". Helps teams escape estimate-driven development and Scrum fatigue. The Shape Up method (created by Ryan Singer at Basecamp/37signals) uses fixed time boxes, variable scope, and collaborative shaping to ship meaningful work predictably. |
+| [shaping](skills/shaping/) | Explore solution options and tradeoffs before committing to what to build. |
 | [stakeholder-update-generator](skills/stakeholder-update-generator/) | Create compelling progress updates and release notes. Use when shipping a new feature or need to communicate progress to stakeholders. |
 | [strategic-narrative](skills/strategic-narrative/) | Use when asked to "strategic narrative", "Andy Raskin", "tell our company story", "write a pitch deck", "explain why customers should care", or "movement narrative". Helps craft compelling narratives that define movements rather than just selling products. The Strategic Narrative framework (created by Andy Raskin) transforms pitches from feature lists into stories about change. |
 | [thinking-in-bets](skills/thinking-in-bets/) | Use when asked to "thinking in bets", "make decisions under uncertainty", "think probabilistically", "avoid resulting", "separate decision quality from outcomes", or "reduce bias in decisions". Helps make explicit bets and evaluate decisions on process, not results. The Thinking in Bets framework (from Annie Duke) applies poker strategy to business and life decisions. |
 | [trustworthy-experiments](skills/trustworthy-experiments/) | Use when asked to "run an A/B test", "design an experiment", "check statistical significance", "trust our results", "avoid false positives", or "experiment guardrails". Helps design, run, and interpret controlled experiments correctly. Based on Ronny Kohavi's framework from "Trustworthy Online Controlled Experiments". |
 | [user-feedback-synthesizer](skills/user-feedback-synthesizer/) | Analyze collections of user feedback to identify patterns and themes. Use when you have user feedback from multiple sources that needs synthesis. |
 | [working-backwards](skills/working-backwards/) | Use when asked to "working backwards", "PR/FAQ", "Amazon PR/FAQ", "write a press release", "define a new product", or "write a customer-focused PRD". Helps define products by starting with the customer problem and desired outcome before building. The Working Backwards process (developed at Amazon) forces clarity on customer value before committing engineering resources. |
-
-## Install (via plugin directory / marketplace)
-
-Install in one step in Claude Code (2.1.275 or later):
-
-```text
-/plugin install pmprompt --marketplace pmprompt/claude-plugin-product-management
-```
-
-Or add the marketplace first, then install:
-
-```text
-/plugin marketplace add pmprompt/claude-plugin-product-management
-/plugin install pmprompt@pmprompt-skills
-```
-
-(Exact install UI may vary between Claude Code and Cowork.)
 
 ## Publishing / versioning
 
@@ -130,6 +131,8 @@ When you bump the version, change it in all three places: `.claude-plugin/plugin
 ## Evals
 
 `evals/product-management/` has a human-review eval set with at least one case for every skill (`cases.jsonl`) and a scoring rubric (`rubric.md`). The cases are harness-neutral, so the same plugin behavior can be checked in Claude Code, Cowork, Codex, or another agent workspace. Run `python3 evals/product-management/check_cases.py` to check that every skill has a case.
+
+The native Claude Code evals compare the plugin with a no-plugin baseline. From a trusted checkout with Claude Code signed in, run `claude plugin eval . --no-publish` to keep the results local. The model calls count toward your Claude usage.
 
 ## Workflow commands
 

@@ -1,6 +1,6 @@
 {
   "name": "pmprompt",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Product management skills for Codex: PRDs, roadmaps, prioritization, positioning, and AI agent specs.",
   "author": {
     "name": "pmprompt",
@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "pmprompt",
     "shortDescription": "Product management skills for agents.",
-    "longDescription": "30 reusable product management skills: PRDs, RICE prioritization, positioning, JTBD, Shape Up and shaping, OKRs, experiments and A/B tests, PMF surveys, growth loops, PLG, pricing, competitive analysis, user feedback synthesis, stakeholder updates, AI agent specs, and AI ship bars.",
+    "longDescription": "Review requirements before engineering starts, draft PRDs and stakeholder updates from evidence, and use product management frameworks for discovery, prioritization, positioning, and experiments.",
     "developerName": "pmprompt",
     "category": "Productivity",
     "capabilities": [
@@ -34,7 +34,7 @@
     ],
     "websiteURL": "https://pmprompt.com/claude-product-management-plugin",
     "defaultPrompt": [
-      "Turn this feature idea into a PRD.",
+      "Review this spec before engineering starts.",
       "Prioritize these roadmap options.",
       "Draft a stakeholder update."
     ],
