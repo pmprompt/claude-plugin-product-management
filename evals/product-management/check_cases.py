@@ -23,6 +23,9 @@ for n, line in enumerate((HERE / "cases.jsonl").read_text(encoding="utf-8").spli
     except json.JSONDecodeError as e:
         errors.append(f"line {n}: invalid JSON ({e})")
         continue
+    if not isinstance(case, dict):
+        errors.append(f"line {n}: each line must be a JSON object")
+        continue
     if set(case) != FIELDS:
         errors.append(f"line {n}: fields must be exactly {sorted(FIELDS)}")
     if not all(isinstance(case.get(k), str) and case[k].strip() for k in FIELDS):

@@ -3,7 +3,7 @@ description: "Design pricing that captures value and validates willingness to pa
 argument-hint: "[product or feature]"
 ---
 
-# /pricing — Pricing Strategy Workflow
+# /pmprompt:pricing — Pricing Strategy Workflow
 
 Design pricing that captures value and validates willingness to pay.
 
@@ -31,12 +31,12 @@ Chains value-based pricing frameworks, packaging strategy, and validation experi
 ## Usage
 
 ```
-/pricing [product or feature]
+/pmprompt:pricing [product or feature]
 ```
 
 **Example:**
 ```
-/pricing API analytics platform for SaaS companies
+/pmprompt:pricing API analytics platform for SaaS companies
 ```
 
 ## Output
@@ -46,7 +46,7 @@ Chains value-based pricing frameworks, packaging strategy, and validation experi
 - Pricing validation experiment design
 - Competitive pricing analysis
 
-## Next Steps After /pricing
+## Next Steps After /pmprompt:pricing
 
 - Run willingness-to-pay research
 - Test pricing with early customers

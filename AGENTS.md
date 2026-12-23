@@ -18,9 +18,8 @@ Standards for agents (and humans) working in this repository.
 ## Workflow
 
 1. Make changes in a branch.
-2. Validate JSON:
-   - `.claude-plugin/plugin.json`
-   - `.claude-plugin/marketplace.json`
-3. Sanity check skills:
-   - each `skills/*/SKILL.md` has frontmatter `name` + `description`
+2. Validate manifests, skill/command frontmatter, README skill table, and docs:
+   - `python3 scripts/validate_repo.py` (requires `pyyaml`)
+3. Check eval coverage:
+   - `python3 evals/product-management/check_cases.py`
 4. Update `CHANGELOG.md` for user-facing changes.

@@ -3,17 +3,6 @@ name: product-led-growth
 description: Use when asked about "product-led growth", "PLG strategy", "self-serve growth", "freemium model", "free trial design", "product-led sales", "PQL", or "bottoms-up growth". Helps design and optimize product-led growth motions where the product drives acquisition, activation, and monetization. Based on frameworks from Elena Verna and Hila Qu.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Product-Led Growth (PLG)
 
 ## What It Is
@@ -43,6 +32,24 @@ Use PLG frameworks when you need to:
 - **No individual use case exists**
 - **You lack data infrastructure**
 - **You want instant revenue impact** — PLG takes 12+ months
+
+## Process
+
+1. **Assess PLG fit.** Check time to value, whether a user can get value without sales, price point, buyer role, and touch complexity. State whether PLG, sales-led, or hybrid fits.
+2. **Choose the entry motion.** Compare freemium, free trial, and reverse trial based on time to value, value limits (feature/usage/seat/time), and support cost. State which data would change the recommendation.
+3. **Define activation.** Name the aha moment and core action, and the activation metric (the action and time window). Map the onboarding path to it.
+4. **Design conversion limits.** Pick limits that create paid conversion without blocking value (feature gates, usage caps, seats, time).
+5. **Define PQLs and handoff.** Specify product-qualified lead signals (usage, team size, intent, admin behavior), scoring, routing to product-led sales, and timing. Avoid handing off too early.
+6. **Set metrics and experiments.** Define acquisition, activation, conversion, retention/expansion, and payback metrics; propose experiments.
+
+## Output Format
+
+PLG fit verdict, motion comparison and recommendation, activation definition, free-tier limits, PQL definition, and metrics/dashboard plan.
+
+## Guardrails
+
+- Do not force PLG if time to value is long or the buyer requires enterprise sales; say so.
+- Do not invent conversion benchmarks or usage data.
 
 ## Resources
 

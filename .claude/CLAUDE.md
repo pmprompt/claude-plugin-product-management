@@ -10,8 +10,14 @@ This repository is a **Claude plugin** that packages product management skills.
 
 ## Repo structure
 
-- `.claude-plugin/` — plugin metadata
+- `.claude-plugin/` — Claude plugin and marketplace metadata
+- `.codex-plugin/` — Codex plugin manifest
+- `.agents/plugins/` — Codex marketplace metadata
 - `skills/` — skill folders containing `SKILL.md`
+- `commands/` — workflow command prompts chaining skills
+- `docs/` — contributor and command documentation
+- `evals/` — eval cases, rubric, and coverage checks
+- `scripts/` — repository validation scripts
 
 ## Style guidelines for skills
 

@@ -4,17 +4,6 @@ description: "Calculate RICE scores and prioritize features systematically. Use 
 argument-hint: "[features to evaluate]"
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Feature Prioritization Assistant
 
 ## When to Use
@@ -25,20 +14,23 @@ This skill implements a proven product management framework. The approach combin
 - Need to justify prioritization decisions to leadership
 
 ## What This Skill Does
-Helps you systematically evaluate and prioritize features using the RICE framework (Reach, Impact, Confidence, Effort), providing scores and recommendations.
+Scores features with RICE (Reach, Impact, Confidence, Effort), shows the calculation, validates assumptions, and recommends what to build first while noting factors RICE misses.
 
-## Instructions
-Help me prioritize these features using the RICE framework. For each feature, help me estimate:
+## Process
 
-1. **Reach**: How many users will this impact per month?
-2. **Impact**: How much will this impact each user? (Scale: 0.25=minimal, 0.5=low, 1=medium, 2=high, 3=massive)
-3. **Confidence**: How confident are we in our estimates? (Scale: 0-100%)
-4. **Effort**: How many person-months will this take to build?
+1. **List the candidate features** and the product context. If any feature is too vague to score, ask one clarifying question or state an assumption.
+2. **Estimate each input for every feature:**
+   - **Reach:** number of users or events affected per time period (use the supplied numbers first).
+   - **Impact:** effect per user on the 0.25 (minimal) / 0.5 (low) / 1 (medium) / 2 (high) / 3 (massive) scale.
+   - **Confidence:** 0-100%, reflecting how sure you are in the Reach and Impact estimates. Keep confidence separate from impact and lower it for untested assumptions.
+   - **Effort:** person-months including design, engineering, testing, and launch.
+3. **Calculate and show work:** RICE = (Reach x Impact x Confidence) / Effort. Use supplied values exactly; do not silently replace them.
+4. **Rank and sanity-check.** Present the ranked table. Flag the estimates that most change the ranking (sensitivity), dependencies, and strategic factors RICE misses (for example enterprise deal value behind SSO) without silently overriding the scores.
+5. **Recommend the next bet.** Name the top item or items and suggest how to validate low-confidence assumptions.
 
-Then calculate the RICE score: (Reach × Impact × Confidence) / Effort
+## Output Format
 
-Features to evaluate:
-[List your features with any context you have]
+A table with Feature | Reach | Impact | Confidence | Effort | RICE score, followed by ranking, assumptions, sensitivity, strategic caveats, and a recommended next bet.
 
 ## Best Practices
 - Gather data on current user behavior before estimating Reach
@@ -48,6 +40,10 @@ Features to evaluate:
 - Revisit estimates after initial discovery work
 - Consider dependencies between features
 
+## Guardrails
+- Do not invent reach, impact, confidence, or effort numbers; mark them as assumptions and show what would change the score.
+- Do not let strategic factors silently override the RICE math; call them out explicitly as overrides to discuss.
+
 ## Example
-**Input:** 5 features (notifications, dark mode, API access, mobile app, analytics dashboard)
-**Output:** RICE scores calculated for each, ranked list with reasoning, recommendations on which to prioritize, and suggestions for validating assumptions on low-c...
+**Input:** Five features (notifications, dark mode, API access, mobile app, analytics dashboard) with rough user counts.
+**Output:** RICE scores calculated for each, the arithmetic shown, a ranked list with reasoning, recommendations on which to prioritize, and suggestions for validating assumptions on low-confidence items.

@@ -3,17 +3,6 @@ name: working-backwards
 description: Use when asked to "working backwards", "PR/FAQ", "Amazon PR/FAQ", "write a press release", "define a new product", or "write a customer-focused PRD". Helps define products by starting with the customer problem and desired outcome before building. The Working Backwards process (developed at Amazon) forces clarity on customer value before committing engineering resources.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Working Backwards
 
 ## What It Is
@@ -43,6 +32,24 @@ Use Working Backwards when you need to:
 - The work is incremental optimization (A/B tests, bug fixes)
 - You're executing on an already-defined product
 - The scope is too small to warrant the overhead
+
+## Process
+
+1. **Start from the customer.** Define the customer, the problem, and the benefit before discussing features or technology.
+2. **Write the press release first.** Use Amazon's format: headline (customer benefit), subheading (who it is for and what it does), summary, problem, solution, a customer quote (hypothetical; label it as illustrative), how to get started, and a call to action. Date it to the future launch date.
+3. **Write the external FAQ.** Questions customers would ask: pricing, availability, compatibility, data/privacy, support.
+4. **Write the internal FAQ.** Questions leadership and engineering would ask: cost, risks, fraud or workarounds, dependencies, go-to-market, what is out of scope, and what would make us stop.
+5. **Iterate and prune.** If the PR/FAQ is boring, vague, or hard to write, the idea may be weak; revise the idea before building. Identify the riskiest assumptions and how to test them.
+6. **Keep language customer-centric.** Avoid jargon and internal acronyms.
+
+## Output Format
+
+A future-dated press release, external FAQ, internal FAQ, and a short list of risky assumptions to validate. If the user wants another format such as a customer-focused PRD, adapt the sections.
+
+## Guardrails
+
+- Do not present hypothetical quotes or dates as real; label them as draft.
+- Do not invent customer evidence or numbers; ask or mark placeholders.
 
 ## Resources
 

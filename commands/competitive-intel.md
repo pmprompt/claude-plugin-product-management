@@ -3,7 +3,7 @@ description: "Deep competitive analysis from positioning to strategic moats."
 argument-hint: "[market or category]"
 ---
 
-# /competitive-intel — Competitive Intelligence Workflow
+# /pmprompt:competitive-intel — Competitive Intelligence Workflow
 
 Deep competitive analysis from positioning to strategic moats.
 
@@ -29,12 +29,12 @@ Chains competitive analysis, power dynamics, and positioning to understand your 
 ## Usage
 
 ```
-/competitive-intel [market or category]
+/pmprompt:competitive-intel [market or category]
 ```
 
 **Example:**
 ```
-/competitive-intel Design tool market (Figma, Sketch, Adobe XD)
+/pmprompt:competitive-intel Design tool market (Figma, Sketch, Adobe XD)
 ```
 
 ## Output
@@ -44,8 +44,8 @@ Chains competitive analysis, power dynamics, and positioning to understand your 
 - 7 Powers assessment (who has which powers)
 - Recommended positioning and differentiation strategy
 
-## Next Steps After /competitive-intel
+## Next Steps After /pmprompt:competitive-intel
 
-- `/strategy` — Build full strategic narrative
-- `/pricing` — Competitive pricing analysis
+- `/pmprompt:strategy` — Build full strategic narrative
+- `/pmprompt:pricing` — Competitive pricing analysis
 - Update positioning on website and sales materials

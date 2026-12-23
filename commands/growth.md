@@ -3,7 +3,7 @@ description: "Design self-reinforcing growth loops and retention mechanics."
 argument-hint: "[product]"
 ---
 
-# /growth — Growth Strategy Workflow
+# /pmprompt:growth — Growth Strategy Workflow
 
 Design self-reinforcing growth loops and retention mechanics.
 
@@ -31,12 +31,12 @@ Chains growth loops, habit formation, and product-led growth to create a compoun
 ## Usage
 
 ```
-/growth [product]
+/pmprompt:growth [product]
 ```
 
 **Example:**
 ```
-/growth Project management tool for agencies
+/pmprompt:growth Project management tool for agencies
 ```
 
 ## Output
@@ -46,7 +46,7 @@ Chains growth loops, habit formation, and product-led growth to create a compoun
 - PLG motion (acquire → activate → monetize)
 - Engagement hierarchy (retention mechanics)
 
-## Next Steps After /growth
+## Next Steps After /pmprompt:growth
 
 - Prioritize loops by feasibility + impact
 - Build instrumentation for loop metrics

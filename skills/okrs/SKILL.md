@@ -3,17 +3,6 @@ name: okrs
 description: Use when asked to "set OKRs", "objectives and key results", "quarterly OKR planning", "align objectives", "measure OKR progress", or "focus priorities with OKRs". Helps teams focus on what matters most and create a cadence of progress. The OKR framework (originated by Andy Grove at Intel, popularized by John Doerr at Google) creates alignment, focus, and learning cycles. Christina Wodtke's Radical Focus approach emphasizes simplicity and avoiding common pitfalls.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # OKRs (Objectives and Key Results)
 
 ## What It Is
@@ -41,6 +30,23 @@ Use OKRs when you need to:
 - Your company lacks psychological safety
 - You want to track ALL the work (OKRs are for priorities, not comprehensive task lists)
 - Teams aren't empowered to decide HOW to achieve outcomes
+
+## Process
+
+1. **Confirm strategy and cadence.** Check that there is a clear strategy and an empowered team. If not, say OKRs will expose that gap rather than fix it.
+2. **Set one objective per team per quarter.** Make it qualitative, ambitious, and memorable. If the user wants several themes, recommend choosing one and explain the tradeoff; if they insist, make the priority order explicit.
+3. **Write 2-3 key results.** Each KR must be measurable, outcome-based, and include a baseline and target (or a clearly marked placeholder when data is missing). Do not put initiatives, projects, or "launch X" into key results; list those separately as initiatives.
+4. **Set confidence and check-ins.** Record confidence on a consistent scale (for example 1-10) and list dependencies and blockers. Set a weekly check-in (progress, confidence, blockers) and a quarterly retrospective.
+5. **Flag pitfalls.** Spreading effort across too many objectives, tracking all work, sandbagging, and treating key results as a task list.
+
+## Output Format
+
+For each objective: Objective, 2-3 Key Results with baseline -> target, owner only if supplied, separate initiatives, confidence, and dependencies. End with cadence and pitfalls to watch.
+
+## Guardrails
+
+- Never invent baselines, targets, or metrics; mark missing data and name the question that would fill it.
+- Keep initiatives out of key results.
 
 ## Resources
 

@@ -24,6 +24,14 @@ This is a public plugin that packages product management skills (workflows) for 
    - tool-agnostic where possible
    - written for professional PM workflows
 
+## How to add or modify a workflow command
+
+1. Commands live in `commands/<command-name>.md`
+2. Each command needs YAML frontmatter with `description:` and `argument-hint:`
+3. Commands orchestrate skills; keep the execution instructions in the skill
+4. Reference commands with the `/pmprompt:` namespace in docs and next steps
+5. Update `docs/commands.md` with the command's purpose and skills used
+
 ## Testing locally (Claude Code)
 
 ```bash
@@ -35,6 +43,14 @@ claude --plugin-dir .
 Then run a skill like:
 
 - `/pmprompt:prd-writer`
+
+Before opening a PR, run the repository checks:
+
+```bash
+pip install pyyaml
+python3 scripts/validate_repo.py
+python3 evals/product-management/check_cases.py
+```
 
 ## Submitting changes
 

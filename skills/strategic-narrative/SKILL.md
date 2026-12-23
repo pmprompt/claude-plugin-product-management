@@ -3,17 +3,6 @@ name: strategic-narrative
 description: Use when asked to "strategic narrative", "Andy Raskin", "tell our company story", "write a pitch deck", "explain why customers should care", or "movement narrative". Helps craft compelling narratives that define movements rather than just selling products. The Strategic Narrative framework (created by Andy Raskin) transforms pitches from feature lists into stories about change.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Strategic Narrative
 
 ## What It Is
@@ -46,6 +35,29 @@ Use Strategic Narrative when you need to:
 - **Pure commodity products** — where price truly is the only differentiator
 - **Products with no real choice** — employer-mandated software
 - **Very early stage** — before you've talked to customers
+
+## Process
+
+Use Andy Raskin's strategic narrative sequence:
+
+1. **Name the shift.** Start with an undeniable change in the world (technology, regulation, customer behavior) from an old game to a new game. Back it with evidence.
+2. **Identify winners and losers.** Explain who wins in the new game and what happens to those who keep playing the old one; make the stakes real for the target buyer.
+3. **Show what winners do.** Describe the new rules and capabilities winners need, without pitching your product yet.
+4. **Introduce the product as the way to win.** Position features as capabilities that help the customer play the new game and overcome obstacles.
+5. **Provide evidence.** Show proof (customer stories, data, demos) that you can deliver the new way.
+6. **Draft the deck or opening.** Write the opening slides in the customer's language. Replace the "arrogant doctor" structure (problem -> solution -> why we're better) with this narrative. Keep the buyer at the center.
+
+If the user is not in B2B or the product has no real choice or market shift, say the framework fits less well and adapt it or use positioning instead.
+
+## Output Format
+
+A 5-part outline with a drafted opening (headline slide plus the first 2-3 slides) and evidence to gather. Label hypotheses about the shift.
+
+## Guardrails
+
+- Do not fabricate market trends, customer stories, or statistics; mark unverified claims.
+- Do not lead with product features or "we're better than X."
+- Keep the buyer or customer as the hero, not your company.
 
 ## Resources
 

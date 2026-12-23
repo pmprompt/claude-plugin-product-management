@@ -4,17 +4,6 @@ description: "Analyze collections of user feedback to identify patterns and them
 argument-hint: "[feedback data]"
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # User Feedback Synthesizer
 
 ## When to Use
@@ -24,19 +13,20 @@ This skill implements a proven product management framework. The approach combin
 - Before planning your product roadmap to understand user needs
 
 ## What This Skill Does
-Analyzes user feedback data to extract insights, cluster themes, identify severity levels, and provide actionable recommendations that inform product decisions.
+Clusters feedback into themes with counts and sources, assigns severity, prioritizes by impact and frequency, separates praise from problems, and recommends solutions and quick wins.
 
-## Instructions
-Act as a user research expert. Help me analyze this collection of user feedback by:
+## Process
 
-1. Clustering feedback into themes
-2. Identifying severity levels for each theme
-3. Suggesting potential solutions
-4. Prioritizing issues by impact and frequency
-5. Highlighting quick wins
+1. **Inventory the inputs.** Note each feedback source (support, NPS, interview, sales call, review), counts where supplied, and what segment or timeframe it covers. Note sampling bias across sources.
+2. **Cluster into themes.** Group related items and count occurrences per theme and per source. Preserve supplied counts exactly; do not extrapolate them.
+3. **Assign severity.** Rate each theme's impact on users (blocker, major, minor, praise) and explain why.
+4. **Prioritize by impact and frequency.** Use both, not volume alone. Highlight themes that are high impact but lower frequency.
+5. **Separate praise from problems** and identify what is working so it is not lost.
+6. **Recommend actions.** For each priority theme suggest a potential solution, whether it is a quick win, and what additional evidence or follow-up would validate it.
 
-Your feedback data:
-[paste feedback here]
+## Output Format
+
+A theme table: Theme | Count/sources | Severity | Impact x frequency priority | Evidence sample (only from supplied text). Then praise, recommended solutions, quick wins, and sampling-bias / evidence gaps.
 
 ## Best Practices
 - Include context about your product and target users
@@ -45,10 +35,14 @@ Your feedback data:
 - Note the frequency of each pain point
 - Validate insights with follow-up questions to users
 
+## Guardrails
+- Do not invent quotes, counts, or themes beyond the supplied data.
+- Do not treat raw volume as priority without considering severity and sampling bias.
+- Do not claim statistical representativeness from anecdotal feedback.
+
 ## Example
 **Input:** 50 support tickets about onboarding + 20 user interview transcripts
-**Output:** 3 main themes identified (unclear value proposition, confusing UI, missing integrations), prioritized by impact with specific solution recommendations and estimated effort
-
+**Output:** Main themes identified (for example unclear value proposition, confusing UI, missing integrations), counted and prioritized by impact and frequency, with specific solution recommendations, quick wins, and identified evidence gaps.
 
 ## Further Reading
 

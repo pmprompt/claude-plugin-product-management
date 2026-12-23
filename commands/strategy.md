@@ -3,7 +3,7 @@ description: "Complete product strategy from positioning to defensibility."
 argument-hint: "[product or market]"
 ---
 
-# /strategy — Product Strategy Workflow
+# /pmprompt:strategy — Product Strategy Workflow
 
 Complete product strategy from positioning to defensibility.
 
@@ -29,12 +29,12 @@ Chains positioning, competitive analysis, and strategic narrative to create a co
 ## Usage
 
 ```
-/strategy [product or market]
+/pmprompt:strategy [product or market]
 ```
 
 **Example:**
 ```
-/strategy B2B project management tool for remote agencies
+/pmprompt:strategy B2B project management tool for remote agencies
 ```
 
 ## Output
@@ -44,8 +44,8 @@ Chains positioning, competitive analysis, and strategic narrative to create a co
 - Strategic narrative (5-part story)
 - Recommended focus areas
 
-## Next Steps After /strategy
+## Next Steps After /pmprompt:strategy
 
-- `/discover` — Validate opportunities with customers
-- `/write-prd` — Document first feature set
-- `/pricing` — Design monetization strategy
+- `/pmprompt:discover` — Validate opportunities with customers
+- `/pmprompt:write-prd` — Document first feature set
+- `/pmprompt:pricing` — Design monetization strategy

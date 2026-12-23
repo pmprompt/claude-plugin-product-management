@@ -19,46 +19,13 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.11"
 
-      - name: Validate plugin manifests
-        run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
+      - name: Install validation dependencies
+        run: python -m pip install pyyaml==6.0.2
 
-          paths = [
-              ".claude-plugin/plugin.json",
-              ".claude-plugin/marketplace.json",
-              ".codex-plugin/plugin.json",
-              ".agents/plugins/marketplace.json",
-          ]
-          for name in paths:
-              json.loads(Path(name).read_text(encoding="utf-8"))
-              print(f"Valid JSON: {name}")
-          PY
-
-      - name: Check skill frontmatter
-        run: |
-          python - <<'PY'
-          import re
-          from pathlib import Path
-
-          skills = sorted(Path("skills").glob("*/SKILL.md"))
-          if not skills:
-              raise SystemExit("No skills/*/SKILL.md files found")
-
-          for path in skills:
-              text = path.read_text(encoding="utf-8")
-              match = re.match(r"\A---\s*\n(.*?)\n---(?:\n|\Z)", text, re.DOTALL)
-              if not match:
-                  raise SystemExit(f"{path}: missing YAML frontmatter")
-              frontmatter = match.group(1)
-              for key in ("name", "description"):
-                  if not re.search(rf"^{key}:\s*\S", frontmatter, re.MULTILINE):
-                      raise SystemExit(f"{path}: missing non-empty {key}: field")
-          print(f"Validated frontmatter in {len(skills)} skills")
-          PY
+      - name: Validate manifests, frontmatter, README, and docs
+        run: python scripts/validate_repo.py
 
       - name: Check eval coverage
         run: python evals/product-management/check_cases.py

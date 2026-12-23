@@ -3,17 +3,6 @@ name: seven-powers
 description: Use when asked to "7 Powers", "build a competitive moat", "analyze defensibility", "find sustainable advantage", "economic moats", or "Hamilton Helmer framework". Helps identify durable competitive advantages. The 7 Powers framework (created by Hamilton Helmer) reveals the economic structures that protect business value from competition.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # 7 Powers: The Foundations of Business Strategy
 
 ## What It Is
@@ -44,6 +33,23 @@ Use 7 Powers when you need to:
 - The business is purely commodity with no differentiation possible
 - You want to justify a strategy you've already decided on
 - You're optimizing operations (power is about structure, not execution)
+
+## Process
+
+1. **Apply two tests to every power.** A power must create a **benefit** (higher price, lower cost, or lower capital intensity) and a **barrier** (something that stops a competitor from copying it). A benefit without a barrier is not a power.
+2. **Assess each of the seven:** Scale economies, Network economies, Counter-positioning, Switching costs, Branding, Cornered resource, Process power. For each, state whether it exists today, could exist later, or does not apply, and why.
+3. **Respect the company's stage.** Powers are built in Origination and Takeoff and can be eroded in Stability. Note whether the company is pre-takeoff, in takeoff, or at stability, because realistic options differ.
+4. **Separate current defensibility from aspiration.** Call out powers the team may be fooling itself about and name the evidence that would prove or disprove them.
+5. **Recommend where to invest.** Pick the one or two powers with the best path and give concrete moves and leading indicators.
+
+## Output Format
+
+A table: Power | Benefit | Barrier | Realistic now/later/not applicable | Evidence or gap | Recommendation. End with the top 2-3 powers to build and what to measure.
+
+## Guardrails
+
+- Do not confuse a strength (great team, fast shipping) with a power that produces durable economic benefit.
+- Do not invent market share, margins, or competitor facts; label assumptions.
 
 ## Resources
 

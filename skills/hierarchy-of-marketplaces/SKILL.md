@@ -3,17 +3,6 @@ name: hierarchy-of-marketplaces
 description: Use when asked about "marketplace strategy", "chicken and egg problem", "liquidity", "two-sided market", "tipping a marketplace", "GMV growth", or "Sarah Tavel marketplaces". Helps founders and product leaders build defensible marketplace businesses by sequencing supply and demand. The Hierarchy of Marketplaces framework (created by Sarah Tavel / Benchmark) provides a progression from focused launch to market dominance.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Hierarchy of Marketplaces
 
 ## What It Is
@@ -46,6 +35,25 @@ Use the Hierarchy of Marketplaces when you need to:
 - You have unlimited capital and no competition (rare)
 - The market has no potential for winner-take-most dynamics
 - You're optimizing a mature, already-dominant marketplace
+
+## Process
+
+Apply Sarah Tavel's hierarchy:
+
+1. **Constrain the market.** Pick a narrow initial market (one city, vertical, or neighborhood) that can reach liquidity. Explain why that slice is winnable.
+2. **Solve chicken-and-egg.** Decide which side to seed first (usually the harder side, often supply), how to seed it manually or with subsidies, and how to measure both sides.
+3. **Define liquidity.** Choose metrics such as fill rate (search-to-match), time to match, repeat usage, and match satisfaction. State current values if supplied or mark unknown.
+4. **Tip the market.** Design the loop that turns supply and demand into self-sustaining growth, explain the move from one niche to adjacent markets, and name what could break it.
+5. **Build defensibility.** Analyze disintermediation risk, repeat usage, network effects, and transaction ownership. Recommend tactics to keep transactions on-platform.
+
+## Output Format
+
+An assessment covering initial market, seed side and tactic, liquidity metrics, tipping loop, and defensibility risks with mitigations.
+
+## Guardrails
+
+- Do not assume both sides arrive at once; always name the constrained market and seed side.
+- Do not invent GMV, take rate, or fill rates; ask or mark unknown.
 
 ## Resources
 
