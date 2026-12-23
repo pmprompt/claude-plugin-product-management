@@ -4,6 +4,8 @@ All notable changes to this Claude plugin will be documented here.
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-22
+
 ### Added
 - Actionable process, output-format, and guardrail instructions in the framework skills that previously only summarized the concept, including `trustworthy-experiments`, `pmf-survey`, `jobs-to-be-done`, `okrs`, `positioning-canvas`, `seven-powers`, and the other reference-style skills.
 - Progressive-disclosure references: long framework background, book lists, templates, and worked examples now live in one-level-deep `references/` files, keeping each `SKILL.md` concise and under Anthropic's 500-line guideline.
@@ -12,6 +14,7 @@ All notable changes to this Claude plugin will be documented here.
 - 26 additional eval cases covering missing inputs, adversarial requests, prompt injection, dark patterns, and disambiguation, plus native routing evals for `shaping` vs `shape-up` and `trustworthy-experiments` vs `ab-test-designer`.
 - `scripts/validate_repo.py` validates plugin manifest JSON and version agreement, strict YAML frontmatter for skills and commands, skill-name/folder matching, Anthropic description rules and the repo description budget, required skill sections, progressive-disclosure references, TOCs, README skill-table sync, docs namespacing, and relative links.
 - Plugin icon at `.claude-plugin/icon.png`.
+- Automated release workflow creates and publishes the `vX.Y.Z` tag/release when the manifest version is bumped on `main`; release validation lives in `scripts/release.py` and is shared with the tag-triggered Release workflow.
 
 ### Changed
 - All skill descriptions rewritten in the third person with concise "what it does + Use when..." trigger language, aligned with Anthropic's discovery guidance; the README table is generated from frontmatter.
