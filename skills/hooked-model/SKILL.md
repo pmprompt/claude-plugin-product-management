@@ -1,19 +1,11 @@
 ---
 name: hooked-model
-description: Use when asked to "build habit-forming products", "Hooked model", "trigger action reward investment", "create sticky behavior loops", or "design habit loops". Helps design products that form unprompted user habits. The Hooked Model (created by Nir Eyal) explains how products create habits through Trigger, Action, Variable Reward, and Investment.
+description: "Designs habit-forming product loops with the Hooked Model: trigger, action, variable reward, and investment. Use when asked to build habit loops, sticky behavior, or engagement without notification spam."
 ---
 
 # The Hooked Model
 
-## What It Is
-
-The Hooked Model is a framework for building products that create unprompted user engagement. The core insight: **habit-forming products connect to internal triggers through a repeating cycle of trigger, action, reward, and investment.**
-
-When a product becomes a habit, users engage without external prompts. They don't need ads, emails, or notifications to come back. They return because the product has become their automatic response to an internal trigger like boredom, loneliness, uncertainty, or FOMO.
-
-The key shift: Move from asking "How do we get users to open the app?" to asking "What internal trigger do we want to own, and how do we become the automatic response to it?"
-
-## When to Use It
+## When to Use
 
 Use the Hooked Model when you need to:
 
@@ -25,11 +17,15 @@ Use the Hooked Model when you need to:
 - **Prioritize which features to build** based on habit potential
 - **Increase customer lifetime value** through deeper product integration
 
-## When Not to Use It
+## When Not to Use
 
 - The product is inherently infrequent (e.g., buying a house, annual insurance)
 - Users should consciously evaluate each decision (e.g., financial trading, medical diagnosis)
 - Habit formation would harm users rather than help them
+
+## Related Skills
+
+Use `hierarchy-of-engagement` for retention strategy, and `growth-loops` before building habit loops at scale.
 
 ## Process
 
@@ -50,13 +46,12 @@ A Hooked loop table: Trigger (external/internal) | Action | Variable reward | In
 - Do not add notification dependence; the goal is internal triggers, not louder pushes.
 - Do not invent behavioral data.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Books:**
-- *Hooked: How to Build Habit-Forming Products* by Nir Eyal
-- *Indistractable: How to Control Your Attention and Choose Your Life* by Nir Eyal
+## Background and Further Reading
 
-
-## Further Reading
-
-- [Hooked Model](https://www.productcompass.pm/p/hooked-model)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

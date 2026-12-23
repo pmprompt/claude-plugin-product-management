@@ -3,51 +3,11 @@ description: "End-to-end launch planning from positioning to post-launch metrics
 argument-hint: "[product or feature]"
 ---
 
-# /pmprompt:plan-launch — Product Launch Workflow
+Create a launch plan for the user's input in `$ARGUMENTS`.
 
-End-to-end launch planning from positioning to post-launch metrics.
+1. Use the `positioning-canvas` skill to confirm target audience, category, and differentiated value.
+2. Define a phased launch approach (soft, limited, full), channels, owners only where supplied, and timeline.
+3. Use the `pmf-survey` skill to design the post-launch PMF measurement plan.
+4. Use the `okrs` skill to define success metrics with baselines and targets, or clearly marked placeholders.
 
-## What It Does
-
-Chains positioning, messaging, launch tactics, and success metrics into a complete go-to-market plan.
-
-## When to Use
-
-- Launching new product or major feature
-- Need structured launch checklist
-- First time launching and want best practices
-- Stakeholder alignment on GTM approach
-
-## Workflow
-
-1. **Positioning** — Confirm competitive positioning and target audience (uses `positioning-canvas` skill)
-
-2. **Launch Strategy** — Choose launch type (soft/limited/full), channels, timeline (synthesizes best practices)
-
-3. **PMF Validation Plan** — Design Sean Ellis test and measurement approach (uses `pmf-survey` skill)
-
-4. **Success Metrics** — Define leading/lagging indicators and targets (uses `okrs` skill)
-
-## Usage
-
-```
-/pmprompt:plan-launch [product or feature]
-```
-
-**Example:**
-```
-/pmprompt:plan-launch AI code review tool for engineering teams
-```
-
-## Output
-
-- Launch positioning and messaging
-- Phase-by-phase launch plan (soft → limited → full)
-- PMF measurement approach (40% benchmark)
-- Success dashboard (North Star + input metrics)
-
-## Next Steps After /pmprompt:plan-launch
-
-- Execute launch plan
-- Run PMF survey at milestones
-- `/pmprompt:growth` — Design retention and growth loops
+Return launch positioning and messaging, a phase-by-phase launch plan, the PMF measurement approach, and a success dashboard. Suggest `/pmprompt:growth` next. If `$ARGUMENTS` is empty, ask for the product or feature. Do not invent launch dates, targets, or customer metrics; label assumptions.

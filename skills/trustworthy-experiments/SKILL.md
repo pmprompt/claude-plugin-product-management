@@ -1,22 +1,11 @@
 ---
 name: trustworthy-experiments
-description: Use when asked to "run an A/B test", "design an experiment", "check statistical significance", "trust our results", "avoid false positives", or "experiment guardrails". Helps design, run, and interpret controlled experiments correctly. Based on Ronny Kohavi's framework from "Trustworthy Online Controlled Experiments".
+description: "Designs, runs, and interprets trustworthy controlled experiments using OEC, guardrails, sample size, pre-registration, SRM checks, and Twyman's Law. Use for experiment design, validity checks, or suspicious A/B results."
 ---
 
 # Trustworthy Experiments
 
-## What It Is
-
-Trustworthy Experiments is a framework for running controlled experiments (A/B tests) that produce reliable, actionable results. The core insight: **most experiments fail, and many "successful" results are actually false positives.**
-
-The key shift: Move from "Did the experiment show a positive result?" to "Can I trust this result enough to act on it?"
-
-Ronny Kohavi, who built experimentation platforms at Microsoft, Amazon, and Airbnb, found that:
-- **66-92% of experiments fail** to improve the target metric
-- **8% of experiments have invalid results** due to sample ratio mismatch alone
-- When the base success rate is 8%, a P-value of 0.05 still means **26% false positive risk**
-
-## When to Use It
+## When to Use
 
 Use Trustworthy Experiments when you need to:
 
@@ -28,7 +17,7 @@ Use Trustworthy Experiments when you need to:
 - **Diagnose why results look suspicious** (Twyman's Law)
 - **Speed up experimentation** without sacrificing validity
 
-## When Not to Use It
+## When Not to Use
 
 Don't use controlled experiments when:
 
@@ -37,6 +26,10 @@ Don't use controlled experiments when:
 - **There's no real user choice** — Employer-mandated software
 - **You need immediate decisions** — Experiments need time
 - **The metric can't be measured** — No experiment without observable outcomes
+
+## Related Skills
+
+Use `ab-test-designer` for a focused A/B test design, and `ai-ship-bar` for offline AI feature quality bars.
 
 ## Process
 
@@ -58,7 +51,16 @@ Return: **Decision and assumption**, **Experiment design** (unit, population, va
 - If the user supplies a result with an SRM, peeking, or early stop, do not accept it at face value.
 - Confidence intervals and practical impact matter more than a p-value alone.
 
-## Resources
+## Example
 
-**Book:**
-- *Trustworthy Online Controlled Experiments* by Ronny Kohavi, Diane Tang, and Ya Xu
+See [references/example.md](references/example.md) for a synthetic worked example.
+
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
+
+## Background and Further Reading
+
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

@@ -1,23 +1,11 @@
 ---
 name: design-sprint
-description: Use when asked to "run a design sprint", "5-day sprint", "prototype in a week", "test ideas before building", or "Jake Knapp sprint". Helps teams go from problem to tested prototype in five days. The Design Sprint framework (created by Jake Knapp at Google Ventures) compresses months of work into one focused week.
+description: "Plans and runs a Jake Knapp five-day design sprint from mapping and sketching through prototype and customer tests. Use when asked for a 5-day or design sprint, or to test ideas before building."
 ---
 
 # Design Sprint
 
-## What It Is
-
-A Design Sprint is a five-day process for answering critical business questions through design, prototyping, and testing with customers. Developed by Jake Knapp at Google Ventures (now GV), it has been used by teams at Slack, Uber, Airbnb, LEGO, the New York Times, and hundreds of startups.
-
-The core insight: **Instead of debating ideas for months then building for months, compress everything into one week.** By Friday, you'll have tested a realistic prototype with real customers and know whether you're on the right track.
-
-A Design Sprint changes the defaults of how teams work:
-- Instead of endless brainstorming: structured individual sketching
-- Instead of design by committee: one Decider with authority
-- Instead of building real products: realistic "fake" prototypes
-- Instead of launching and hoping: testing with 5 target customers
-
-## When to Use It
+## When to Use
 
 Use a Design Sprint when:
 
@@ -28,12 +16,16 @@ Use a Design Sprint when:
 - **You need alignment** — stakeholders have different visions
 - **Time pressure exists** — you have a deadline or limited runway
 
-## When Not to Use It
+## When Not to Use
 
 - You already have strong signal from existing customers (iterate instead)
 - The solution is obvious and low-risk (just build it)
 - Key stakeholders can't commit to the full week
 - You don't have access to target customers for testing
+
+## Related Skills
+
+Use `shaping` to frame the problem before a sprint, and `trustworthy-experiments` when a lighter test is enough.
 
 ## Process
 
@@ -54,13 +46,12 @@ A sprint plan with goal, sprint questions, roles (Decider, Facilitator, Designer
 - Keep the prototype fake but realistic; do not start building the real product.
 - Do not invent customer availability or research; flag missing prerequisites.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Books:**
-- *Sprint* by Jake Knapp with John Zeratsky and Braden Kowitz
-- *Make Time* by Jake Knapp and John Zeratsky
+## Background and Further Reading
 
-
-## Further Reading
-
-- [Design Sprint](https://www.productcompass.pm/p/design-sprint)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

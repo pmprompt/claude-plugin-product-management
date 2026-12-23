@@ -1,21 +1,11 @@
 ---
 name: working-backwards
-description: Use when asked to "working backwards", "PR/FAQ", "Amazon PR/FAQ", "write a press release", "define a new product", or "write a customer-focused PRD". Helps define products by starting with the customer problem and desired outcome before building. The Working Backwards process (developed at Amazon) forces clarity on customer value before committing engineering resources.
+description: "Applies Amazon's Working Backwards process by writing a PR/FAQ with press release, external FAQ, and internal FAQ before building. Use for PR/FAQ, customer-focused PRDs, or defining a new product."
 ---
 
 # Working Backwards
 
-## What It Is
-
-Working Backwards is Amazon's product development methodology. The core insight: **start with the customer problem and work backward to the solution, not the other way around.**
-
-Most teams work forward: "We have this technology/capability/idea — what can we build with it?" Working Backwards inverts this: "What problem does the customer have? What would the ideal solution look like? Now, how do we build it?"
-
-The mechanism: Write an internal press release and FAQ *before* building anything. If you can't write a compelling press release, you don't have a compelling product.
-
-As Jeff Bezos put it: "We took it as an article of faith — if we served customers well, if we prioritized customers and delivered for them, things like sales, revenue, and free cash flow would follow."
-
-## When to Use It
+## When to Use
 
 Use Working Backwards when you need to:
 
@@ -27,11 +17,15 @@ Use Working Backwards when you need to:
 - **Create a shared vision** that engineering, design, and leadership can rally around
 - **Decide whether an idea is worth pursuing** at all
 
-## When Not to Use It
+## When Not to Use
 
 - The work is incremental optimization (A/B tests, bug fixes)
 - You're executing on an already-defined product
 - The scope is too small to warrant the overhead
+
+## Related Skills
+
+Use `prd-writer` for implementation-focused requirements after the PR/FAQ, and `positioning-canvas` to clarify category.
 
 ## Process
 
@@ -51,8 +45,12 @@ A future-dated press release, external FAQ, internal FAQ, and a short list of ri
 - Do not present hypothetical quotes or dates as real; label them as draft.
 - Do not invent customer evidence or numbers; ask or mark placeholders.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Books:**
-- *Working Backwards* by Bill Carr and Colin Bryar
-- *The Everything Store* by Brad Stone
+## Background and Further Reading
+
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

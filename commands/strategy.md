@@ -3,49 +3,10 @@ description: "Complete product strategy from positioning to defensibility."
 argument-hint: "[product or market]"
 ---
 
-# /pmprompt:strategy — Product Strategy Workflow
+Build a product strategy for the user's input in `$ARGUMENTS`.
 
-Complete product strategy from positioning to defensibility.
+1. Use the `positioning-canvas` skill to define competitive alternatives, unique attributes, value, best-fit customers, and market category.
+2. Use the `seven-powers` skill to assess defensibility and choose where to invest.
+3. Use the `strategic-narrative` skill to craft the why-now story and opening narrative.
 
-## What It Does
-
-Chains positioning, competitive analysis, and strategic narrative to create a coherent product strategy.
-
-## When to Use
-
-- New product or market entry
-- Repositioning existing product
-- Need strategic clarity for roadmap decisions
-- Stakeholder alignment on direction
-
-## Workflow
-
-1. **Positioning Canvas** — Define competitive alternatives, differentiated value, target customers, and category (uses `positioning-canvas` skill)
-
-2. **7 Powers Analysis** — Identify sources of durable competitive advantage (uses `seven-powers` skill)
-
-3. **Strategic Narrative** — Craft the "why now" story connecting market forces to your strategy (uses `strategic-narrative` skill)
-
-## Usage
-
-```
-/pmprompt:strategy [product or market]
-```
-
-**Example:**
-```
-/pmprompt:strategy B2B project management tool for remote agencies
-```
-
-## Output
-
-- Completed Positioning Canvas
-- 7 Powers assessment with top 2-3 power sources
-- Strategic narrative (5-part story)
-- Recommended focus areas
-
-## Next Steps After /pmprompt:strategy
-
-- `/pmprompt:discover` — Validate opportunities with customers
-- `/pmprompt:write-prd` — Document first feature set
-- `/pmprompt:pricing` — Design monetization strategy
+Return the completed positioning canvas, 7 Powers assessment with top power sources, strategic narrative, and recommended focus areas. Suggest `/pmprompt:discover` to validate opportunities, `/pmprompt:write-prd` to document the first feature set, or `/pmprompt:pricing` to design monetization. If `$ARGUMENTS` is empty, ask for the product or market. Do not invent competitor facts or market data; label assumptions.

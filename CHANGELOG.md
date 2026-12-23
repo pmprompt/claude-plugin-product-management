@@ -6,12 +6,21 @@ All notable changes to this Claude plugin will be documented here.
 
 ### Added
 - Actionable process, output-format, and guardrail instructions in the framework skills that previously only summarized the concept, including `trustworthy-experiments`, `pmf-survey`, `jobs-to-be-done`, `okrs`, `positioning-canvas`, `seven-powers`, and the other reference-style skills.
-- `scripts/validate_repo.py` validates plugin manifest JSON and version agreement, strict YAML frontmatter for skills and commands, skill-name/folder matching, README skill-table sync, and namespaced command references in docs.
+- Progressive-disclosure references: long framework background, book lists, templates, and worked examples now live in one-level-deep `references/` files, keeping each `SKILL.md` concise and under Anthropic's 500-line guideline.
+- Worked examples for `jobs-to-be-done`, `okrs`, `pmf-survey`, `positioning-canvas`, `shape-up`, `trustworthy-experiments`, and `stakeholder-update-generator`.
+- [docs/skill-authoring.md](docs/skill-authoring.md) and [docs/skill-map.md](docs/skill-map.md), covering Anthropic Skill authoring best practices, required structure, handoffs, and disambiguations.
+- 26 additional eval cases covering missing inputs, adversarial requests, prompt injection, dark patterns, and disambiguation, plus native routing evals for `shaping` vs `shape-up` and `trustworthy-experiments` vs `ab-test-designer`.
+- `scripts/validate_repo.py` validates plugin manifest JSON and version agreement, strict YAML frontmatter for skills and commands, skill-name/folder matching, Anthropic description rules and the repo description budget, required skill sections, progressive-disclosure references, TOCs, README skill-table sync, docs namespacing, and relative links.
 - Plugin icon at `.claude-plugin/icon.png`.
 
 ### Changed
+- All skill descriptions rewritten in the third person with concise "what it does + Use when..." trigger language, aligned with Anthropic's discovery guidance; the README table is generated from frontmatter.
+- Every skill now has `When to Use`, `When Not to Use`, `Process`, `Output Format`, `Guardrails`, and `Checklist` sections, with `Related Skills` handoffs for overlapping workflows.
+- Skill cross-references are harness-neutral (skill names instead of `/pmprompt:` slash commands).
 - Skill instructions now address the agent directly instead of using prompt-style "Help me..." templates (`ab-test-designer`, `competitive-analysis-framework`, `feature-prioritization-assistant`, `user-feedback-synthesizer`).
-- Removed the repeated generic Domain Context and Input Requirements boilerplate from skills.
+- Removed the repeated generic Domain Context and Input Requirements boilerplate, redundant "What This Skill Does" text, and duplicated theory from main skill files.
+- Added untrusted-content guardrails to research and document-reading skills (`review-spec`, `competitive-analysis-framework`, `user-feedback-synthesizer`, `product-led-seo`, `stakeholder-update-generator`, `prd-writer`).
+- All 9 commands are now concise `$ARGUMENTS` skill orchestrators instead of duplicate framework documentation.
 - `/pmprompt:okr-planning` now follows the `okrs` skill: one focused objective, 2-3 outcome-based key results, and separate initiatives.
 - `/pmprompt:discover` uses `trustworthy-experiments` for assumption prioritization, and commands now reference the `/pmprompt:` namespace consistently.
 - `docs/commands.md` uses namespaced command examples; `CONTRIBUTING.md` documents how to add commands; `.claude/CLAUDE.md` and `AGENTS.md` describe the full repo layout and validation workflow.

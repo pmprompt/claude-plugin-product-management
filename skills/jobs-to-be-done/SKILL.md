@@ -1,19 +1,11 @@
 ---
 name: jobs-to-be-done
-description: Use when asked to "jobs to be done", "JTBD", "why customers churn", "prep for customer interviews", "hire and fire products", or "find real competitors". Helps discover unmet needs and the context behind purchasing decisions. The Jobs to be Done framework (created by Clayton Christensen and Bob Moesta) explains why customers hire and fire products.
+description: "Applies Jobs-to-be-Done to uncover customer motivation, real alternatives, and switching forces. Use for JTBD, churn diagnosis, customer interview prep, or finding true competitors."
 ---
 
 # Jobs-to-be-Done (JTBD)
 
-## What It Is
-
-Jobs-to-be-Done is a framework for understanding customer motivation. The core insight: **people don't buy products, they hire them to make progress in their lives.**
-
-When someone buys a product, they're not buying features or benefits—they're hiring that product to do a job. Understanding that job unlocks everything: positioning, messaging, feature prioritization, and competitive strategy.
-
-The key shift: Move from asking "What do customers want?" to asking "What progress are customers trying to make?"
-
-## When to Use It
+## When to Use
 
 Use JTBD when you need to:
 
@@ -25,11 +17,15 @@ Use JTBD when you need to:
 - **Prioritize your roadmap** based on real customer progress
 - **Identify new market opportunities** through struggling moments
 
-## When Not to Use It
+## When Not to Use
 
 - There's no real customer choice (e.g., employer-mandated software)
 - The purchase is pure habit with no conscious decision
 - You want to validate a hypothesis you've already decided on
+
+## Related Skills
+
+Use `opportunity-solution-trees` after JTBD research to connect opportunities to solutions and experiments.
 
 ## Process
 
@@ -54,14 +50,16 @@ For interview prep: a short guide with timeline stages, example questions, probe
 - Do not invent quotes, customer counts, or reasons. Mark gaps as unknown.
 - Treat non-consumption and workarounds as real competitors.
 
-## Resources
+## Example
 
-**Books:**
-- *Demand-Side Sales* by Bob Moesta
-- *Competing Against Luck* by Clayton Christensen
-- *When Coffee and Kale Compete* by Alan Klement
+See [references/example.md](references/example.md) for a synthetic worked example.
 
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-## Further Reading
+## Background and Further Reading
 
-- [Jtbd Framework](https://www.productcompass.pm/p/jtbd-framework)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

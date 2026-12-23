@@ -1,20 +1,23 @@
 ---
 name: feature-prioritization-assistant
-description: "Calculate RICE scores and prioritize features systematically. Use when building your product roadmap and need to make data-driven prioritization decisions."
+description: "Scores and ranks features with RICE (Reach, Impact, Confidence, Effort), shows the calculation, and flags strategic factors RICE misses. Use when prioritizing a roadmap or choosing which features to build next."
 argument-hint: "[features to evaluate]"
 ---
 
 # Feature Prioritization Assistant
 
 ## When to Use
+
 - Building your product roadmap
 - Need to choose between multiple feature ideas
 - Stakeholders are debating which features to build first
 - Want to make data-driven prioritization decisions
 - Need to justify prioritization decisions to leadership
 
-## What This Skill Does
-Scores features with RICE (Reach, Impact, Confidence, Effort), shows the calculation, validates assumptions, and recommends what to build first while noting factors RICE misses.
+## When Not to Use
+
+- Comparing discovery assumptions or experiment risk — use `trustworthy-experiments`
+- Setting outcomes and key results — use `okrs`
 
 ## Process
 
@@ -33,6 +36,7 @@ Scores features with RICE (Reach, Impact, Confidence, Effort), shows the calcula
 A table with Feature | Reach | Impact | Confidence | Effort | RICE score, followed by ranking, assumptions, sensitivity, strategic caveats, and a recommended next bet.
 
 ## Best Practices
+
 - Gather data on current user behavior before estimating Reach
 - Base Impact on user research and pain point severity
 - Be honest about Confidence levels - lower confidence for assumptions
@@ -41,9 +45,17 @@ A table with Feature | Reach | Impact | Confidence | Effort | RICE score, follow
 - Consider dependencies between features
 
 ## Guardrails
+
 - Do not invent reach, impact, confidence, or effort numbers; mark them as assumptions and show what would change the score.
 - Do not let strategic factors silently override the RICE math; call them out explicitly as overrides to discuss.
 
 ## Example
+
 **Input:** Five features (notifications, dark mode, API access, mobile app, analytics dashboard) with rough user counts.
 **Output:** RICE scores calculated for each, the arithmetic shown, a ranked list with reasoning, recommendations on which to prioritize, and suggestions for validating assumptions on low-confidence items.
+
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear

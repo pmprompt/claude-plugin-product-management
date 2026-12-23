@@ -1,31 +1,11 @@
 ---
 name: positioning-canvas
-description: Use when asked to "position my product", "positioning canvas", "differentiate from competitors", "figure out our category", "repositioning", or "why customers should pick us". Helps define competitive alternatives, differentiated value, target customers, and market category. April Dunford's positioning framework from "Obviously Awesome" makes your product's value obvious to the right customers.
+description: "Applies April Dunford's positioning canvas to define competitive alternatives, unique attributes, value, best-fit customers, and market category. Use for positioning, repositioning, or differentiation questions."
 ---
 
 # Positioning Canvas
 
-## What It Is
-
-Positioning defines how your product is the best in the world at delivering some value that a well-defined set of customers care a lot about.
-
-**The core insight:** Positioning is not messaging. It's not your tagline. It's the fundamental strategic decision about how you win in the market — what you compete against, how you're different, what value only you can deliver, and who cares most about that value.
-
-When positioning is weak:
-- Prospects don't understand what you are on first contact
-- Sales calls require 3+ meetings before "the light comes on"
-- You win deals but customers churn because expectations didn't match reality
-- Different teams (sales, marketing, product) tell different stories
-
-When positioning is strong:
-- It feels obvious — "of course that's what it is"
-- Qualified prospects immediately understand why they should care
-- Your differentiated value is clear against alternatives
-- Everyone in the company tells the same story
-
-**Credit:** This framework comes from April Dunford, author of *Obviously Awesome* and *Sales Pitch*, who has positioned over 200 B2B tech companies.
-
-## When to Use It
+## When to Use
 
 Use Positioning Canvas when you need to:
 
@@ -37,11 +17,15 @@ Use Positioning Canvas when you need to:
 - **Build a sales pitch** — translate positioning into a story that wins deals
 - **Reposition after market changes** — your product evolved, competition shifted, or customers changed
 
-## When Not to Use It
+## When Not to Use
 
 - **You're pre-product-market-fit** — Keep positioning loose until you see patterns in who loves you and why.
 - **You want to validate a hypothesis** — Positioning captures what's true today based on evidence.
 - **You're only focused on messaging** — Positioning is an input to messaging, not messaging itself.
+
+## Related Skills
+
+Use `strategic-narrative` to turn the canvas into a pitch narrative, and `seven-powers` for defensibility.
 
 ## Process
 
@@ -64,14 +48,16 @@ A filled canvas (Competitive alternatives | Unique attributes | Value | Best-fit
 - Do not start with a tagline or category and work backward; the order matters.
 - Do not invent competitor facts or customer research. Use only supplied evidence or mark assumptions.
 
-## Resources
+## Example
 
-**Books:**
-- *Obviously Awesome* by April Dunford
-- *Sales Pitch* by April Dunford
-- *Positioning: The Battle for Your Mind* by Al Ries and Jack Trout
+See [references/example.md](references/example.md) for a synthetic worked example.
 
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-## Further Reading
+## Background and Further Reading
 
-- [Obviously Awesome Positioning Canvas](https://www.productcompass.pm/p/obviously-awesome-positioning-canvas)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

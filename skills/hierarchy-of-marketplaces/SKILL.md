@@ -1,23 +1,11 @@
 ---
 name: hierarchy-of-marketplaces
-description: Use when asked about "marketplace strategy", "chicken and egg problem", "liquidity", "two-sided market", "tipping a marketplace", "GMV growth", or "Sarah Tavel marketplaces". Helps founders and product leaders build defensible marketplace businesses by sequencing supply and demand. The Hierarchy of Marketplaces framework (created by Sarah Tavel / Benchmark) provides a progression from focused launch to market dominance.
+description: "Applies Sarah Tavel's Hierarchy of Marketplaces to constrain a launch market, seed the harder side, measure liquidity, and build defensibility. Use for marketplace strategy, chicken-and-egg, or liquidity questions."
 ---
 
 # Hierarchy of Marketplaces
 
-## What It Is
-
-The Hierarchy of Marketplaces is a framework for building defensible marketplace businesses. The core insight: **GMV is a vanity metric. Happy GMV is what matters.**
-
-Most marketplace founders race to grow GMV as fast as possible, spreading resources thin across markets and categories. This is backwards. The path to a dominant, profitable marketplace requires working through three levels in sequence:
-
-1. **Focus** - Constrain your market to a "thimble" and achieve minimum viable happiness
-2. **Tip** - Reach saturation in your focused market until it tips in your favor
-3. **Dominate** - Only then expand to adjacent markets and categories
-
-The key shift: Move from asking "How do we grow GMV?" to asking "How do we make both sides of our marketplace so happy they retain?"
-
-## When to Use It
+## When to Use
 
 Use the Hierarchy of Marketplaces when you need to:
 
@@ -29,12 +17,16 @@ Use the Hierarchy of Marketplaces when you need to:
 - **Raise funding** and demonstrate real marketplace value
 - **Choose between depth and breadth** in your growth strategy
 
-## When Not to Use It
+## When Not to Use
 
 - You're building a product without two-sided network effects
 - You have unlimited capital and no competition (rare)
 - The market has no potential for winner-take-most dynamics
 - You're optimizing a mature, already-dominant marketplace
+
+## Related Skills
+
+Use `seven-powers` to assess long-term defensibility, and `growth-loops` for growth loops.
 
 ## Process
 
@@ -55,16 +47,12 @@ An assessment covering initial market, seed side and tactic, liquidity metrics, 
 - Do not assume both sides arrive at once; always name the constrained market and seed side.
 - Do not invent GMV, take rate, or fill rates; ask or mark unknown.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Posts by Sarah Tavel:**
-- *Hierarchy of Marketplaces* series on Medium
+## Background and Further Reading
 
-**Books:**
-- *Platform Revolution* by Parker, Van Alstyne, and Choudary
-- *The Cold Start Problem* by Andrew Chen
-
-
-## Further Reading
-
-- [Hierarchy Of Marketplaces](https://www.productcompass.pm/p/hierarchy-of-marketplaces)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

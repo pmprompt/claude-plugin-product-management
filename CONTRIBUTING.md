@@ -15,14 +15,19 @@ This is a public plugin that packages product management skills (workflows) for 
 
 ## How to add or modify a skill
 
-1. Skills live in `skills/<skill-name>/SKILL.md`
-2. Each `SKILL.md` must include YAML frontmatter with at least:
-   - `name:` (kebab-case)
-   - `description:`
-3. Keep instructions:
-   - specific
-   - tool-agnostic where possible
+Read [docs/skill-authoring.md](docs/skill-authoring.md) first. In short:
+
+1. Skills live in `skills/<skill-name>/SKILL.md`; optional long background, templates, and examples live in `skills/<skill-name>/references/`.
+2. Each `SKILL.md` must include YAML frontmatter with:
+   - `name:` (kebab-case, matching the folder, max 64 chars)
+   - `description:` (third person; what the skill does and when to use it; max 400 chars in this repo)
+3. Include the required sections: `When to Use`, `When Not to Use`, `Process`, `Output Format`, `Guardrails`, and `Checklist`.
+4. Keep instructions:
+   - specific and concise; assume the model already knows the framework
+   - tool-agnostic and harness-neutral where possible (refer to other skills by name, not `/pmprompt:` commands)
    - written for professional PM workflows
+   - free of invented metrics, quotes, or customer proof
+5. Keep `SKILL.md` under 500 lines and move detailed material to one-level-deep `references/` files.
 
 ## How to add or modify a workflow command
 
@@ -50,6 +55,7 @@ Before opening a PR, run the repository checks:
 pip install pyyaml
 python3 scripts/validate_repo.py
 python3 evals/product-management/check_cases.py
+claude plugin validate --strict .
 ```
 
 ## Submitting changes

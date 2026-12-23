@@ -3,51 +3,9 @@ description: "Structured product discovery from problem to validated experiments
 argument-hint: "[product idea or problem statement]"
 ---
 
-# /pmprompt:discover — Product Discovery Workflow
+Run product discovery for the user's input in `$ARGUMENTS`.
 
-Structured product discovery from problem to validated experiments.
+1. Use the `opportunity-solution-trees` skill to connect one desired outcome to customer opportunities, candidate solutions, and experiments.
+2. Use the `trustworthy-experiments` skill to surface Value, Usability, Viability, and Feasibility assumptions, rank them by impact x risk, and design 3-5 cheap tests with success criteria.
 
-## What It Does
-
-Chains together Opportunity Solution Trees, assumption testing, and experiment design to take you from a product idea to validated next steps.
-
-## When to Use
-
-- New product or feature idea that needs structured discovery
-- Customer problem that could be solved multiple ways
-- Need to validate assumptions before building
-- Want to map opportunities to outcomes
-
-## Workflow
-
-1. **Build an Opportunity Solution Tree** — Map desired outcome → customer opportunities → solution ideas → experiments (uses `opportunity-solution-trees` skill)
-
-2. **Identify Assumptions** — Surface risky assumptions across Value, Usability, Viability, Feasibility (uses `trustworthy-experiments` skill)
-
-3. **Prioritize Assumptions** — Rank by impact × risk (uses `trustworthy-experiments` skill)
-
-4. **Design Experiments** — Create fast, cheap tests for top assumptions (uses `trustworthy-experiments` skill)
-
-## Usage
-
-```
-/pmprompt:discover [product idea or problem statement]
-```
-
-**Example:**
-```
-/pmprompt:discover AI-powered meeting summarizer for remote teams
-```
-
-## Output
-
-- Complete Opportunity Solution Tree
-- Prioritized list of risky assumptions
-- 3-5 experiment designs with success criteria
-- Suggested next steps
-
-## Next Steps After /pmprompt:discover
-
-- `/pmprompt:strategy` — Define positioning and strategic narrative
-- `/pmprompt:write-prd` — Document the validated solution
-- Run the top experiments and return with learnings
+Return the opportunity solution tree, prioritized assumptions, experiment designs, and suggested next steps. Suggest `/pmprompt:strategy` if the direction is validated or `/pmprompt:write-prd` to document the chosen solution. If `$ARGUMENTS` is empty, ask for the product idea or problem statement. Do not invent metrics, research, or customer evidence; label assumptions.

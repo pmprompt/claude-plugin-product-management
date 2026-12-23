@@ -3,49 +3,10 @@ description: "Deep competitive analysis from positioning to strategic moats."
 argument-hint: "[market or category]"
 ---
 
-# /pmprompt:competitive-intel — Competitive Intelligence Workflow
+Analyze the competitive landscape for the market or category in `$ARGUMENTS`.
 
-Deep competitive analysis from positioning to strategic moats.
+1. Use the `competitive-analysis-framework` skill to compare competitors on explicit dimensions, strengths, weaknesses, and gaps.
+2. Use the `seven-powers` skill to assess which players hold durable powers and where you could build defensibility.
+3. Use the `positioning-canvas` skill to clarify your differentiated value, best-fit customers, and category.
 
-## What It Does
-
-Chains competitive analysis, power dynamics, and positioning to understand your competitive landscape and identify differentiation opportunities.
-
-## When to Use
-
-- Entering new market or category
-- Repositioning against competitors
-- Strategic planning cycle
-- Investor or board presentation prep
-
-## Workflow
-
-1. **Competitive Analysis** — Map competitors' strengths, weaknesses, and positioning (uses `competitive-analysis-framework` skill)
-
-2. **7 Powers** — Identify competitors' power sources and your opportunities (uses `seven-powers` skill)
-
-3. **Positioning Canvas** — Clarify your unique differentiation (uses `positioning-canvas` skill)
-
-## Usage
-
-```
-/pmprompt:competitive-intel [market or category]
-```
-
-**Example:**
-```
-/pmprompt:competitive-intel Design tool market (Figma, Sketch, Adobe XD)
-```
-
-## Output
-
-- Competitive landscape map
-- Competitor strengths/weaknesses analysis
-- 7 Powers assessment (who has which powers)
-- Recommended positioning and differentiation strategy
-
-## Next Steps After /pmprompt:competitive-intel
-
-- `/pmprompt:strategy` — Build full strategic narrative
-- `/pmprompt:pricing` — Competitive pricing analysis
-- Update positioning on website and sales materials
+Return a competitive landscape map, competitor profiles, the 7 Powers assessment, and recommended positioning and differentiation. Label unverified competitor facts instead of inventing pricing, roadmap, or metrics. Suggest `/pmprompt:strategy` or `/pmprompt:pricing` next. If `$ARGUMENTS` is empty, ask for the market and named competitors.

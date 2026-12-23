@@ -1,6 +1,6 @@
 ---
 name: shaping
-description: "Shape a product initiative before building: clarify the problem, explore solution approaches, choose a shape, and define what “done” means."
+description: "Shapes a product initiative before building by clarifying the problem, exploring 2-3 solution approaches, choosing a shape, and defining done criteria. Use for pre-build shaping or choosing between solution approaches before a Shape Up pitch."
 ---
 
 # Shaping (pmprompt)
@@ -15,7 +15,24 @@ Your job is to help the user **shape** a project before implementation:
 
 This is not a PRD. It’s a pre-build decision artifact.
 
-## How to run a shaping session
+## When to Use
+
+- Shaping a new initiative before committing engineering time
+- Choosing among 2-3 solution approaches while the problem is still open
+- Preparing a Shape Up pitch or decision memo
+- Defining boundaries, rabbit holes, and success criteria before breadboarding
+
+## When Not to Use
+
+- The solution is already decided and only needs slicing — use `breadboarding`
+- Running a fixed six-week Shape Up cycle or betting table — use `shape-up`
+- Writing detailed requirements or acceptance criteria — use `prd-writer`
+
+## Related Skills
+
+Use `shape-up` when ready to write a formal pitch or betting table, and `breadboarding` to map the chosen shape.
+
+## Process
 
 ### Step 0 — Pick the output
 Ask the user which artifact they want to end with:
@@ -66,7 +83,7 @@ If the user chooses a shape, transition to breadboarding:
 - Identify system responsibilities
 - Identify integrations and data ownership
 
-Use `/pmprompt:breadboarding` if available.
+Use the `breadboarding` skill if available.
 
 ### Step 6 — Turn it into a Shape Up pitch
 Produce a pitch with:
@@ -78,7 +95,7 @@ Produce a pitch with:
 - **No-gos**
 - **Done when**
 
-## Output format
+## Output Format
 
 Return:
 1) A crisp **pitch** (or decision memo, if chosen)
@@ -86,11 +103,17 @@ Return:
 3) A suggested next step (“breadboard”, “slice”, or “validate assumptions first”)
 
 ## Guardrails
+
 - Don’t pretend we know numbers we don’t have.
 - Avoid scope creep: if it doesn’t fit the appetite, move it to rabbit holes.
 - Keep language professional and shareable.
 
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
 ## Further Reading
 
-- [Shape Up](https://www.productcompass.pm/p/shape-up)
+See [references/background.md](references/background.md) for further reading.

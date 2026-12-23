@@ -14,6 +14,8 @@ Standards for agents (and humans) working in this repository.
 - Skills are practical for professional PM workflows.
 - Outputs are structured and shareable.
 - The README stays accurate and concise.
+- Skills follow [docs/skill-authoring.md](docs/skill-authoring.md) and Anthropic's Skill authoring best practices.
+- Skill handoffs and overlaps are clear in [docs/skill-map.md](docs/skill-map.md).
 
 ## Workflow
 

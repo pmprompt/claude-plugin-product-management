@@ -1,21 +1,11 @@
 ---
 name: monetizing-innovation
-description: Use when asked about "pricing strategy", "willingness to pay", "value metric", "packaging tiers", "good better best pricing", "subscription vs usage pricing", or "price before product". Helps design products customers will pay for and choose pricing models that capture value. Based on Madhavan Ramanujam's Monetizing Innovation framework from Simon-Kucher.
+description: "Designs pricing and packaging with Monetizing Innovation: willingness-to-pay segmentation, value metric, pricing model, and good-better-best tiers. Use for pricing strategy, packaging, or willingness-to-pay questions."
 ---
 
 # Monetizing Innovation
 
-## What It Is
-
-Monetizing Innovation is a framework for designing products that customers need, value, AND are willing to pay for. The core insight: **price is not a number you slap on at the end — it's a measure of value that should guide what you build from the start.**
-
-The key shift: Move from "build the product, then figure out pricing" to "understand willingness to pay, then design the product around it."
-
-72% of innovations fail from a monetization perspective — not because the product is bad, but because companies never validated that customers would actually pay for it.
-
-**Credit:** This framework is based on *Monetizing Innovation* by Madhavan Ramanujam and Georg Tacke of Simon-Kucher & Partners, the world's leading pricing strategy consulting firm.
-
-## When to Use It
+## When to Use
 
 Use Monetizing Innovation when you need to:
 
@@ -28,12 +18,16 @@ Use Monetizing Innovation when you need to:
 - **Prepare for price negotiations** in B2B sales
 - **Navigate pricing in a downturn** without destroying value
 
-## When Not to Use It
+## When Not to Use
 
 - **Commoditized markets** where you have no pricing power
 - **Regulated pricing** environments (healthcare, utilities)
 - **Very early discovery** — you need a product concept to test
 - **Consumer products with pure network effects** where monetization must wait
+
+## Related Skills
+
+Use `positioning-canvas` for category and value positioning before pricing tests, and `product-led-growth` for packaging motion.
 
 ## Process
 
@@ -53,14 +47,12 @@ Target segment, value metric with rationale, pricing model, tier table (Good/Bet
 - Treat any price point as a hypothesis until validated with customers.
 - Do not invent competitor prices or willingness-to-pay data; mark assumptions.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Books:**
-- *Monetizing Innovation* by Madhavan Ramanujam & Georg Tacke
-- *Scaling Innovation* by Madhavan Ramanujam
-- *Confessions of the Pricing Man* by Hermann Simon
+## Background and Further Reading
 
-
-## Further Reading
-
-- [Monetizing Innovation](https://www.productcompass.pm/p/monetizing-innovation)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

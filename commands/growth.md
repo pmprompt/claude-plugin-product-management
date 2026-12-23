@@ -3,51 +3,11 @@ description: "Design self-reinforcing growth loops and retention mechanics."
 argument-hint: "[product]"
 ---
 
-# /pmprompt:growth — Growth Strategy Workflow
+Design a growth strategy for the user's product in `$ARGUMENTS`.
 
-Design self-reinforcing growth loops and retention mechanics.
+1. Use the `growth-loops` skill to map self-reinforcing loops where output becomes input.
+2. Use the `hooked-model` skill to design an ethical habit loop (trigger, action, variable reward, investment).
+3. Use the `product-led-growth` skill to structure self-serve acquisition, activation, and PQL handoff.
+4. Use the `hierarchy-of-engagement` skill to define the core action, accruing benefits, and mounting loss.
 
-## What It Does
-
-Chains growth loops, habit formation, and product-led growth to create a compounding growth engine.
-
-## When to Use
-
-- Have initial PMF, need to scale
-- Want to move beyond paid acquisition
-- Design viral or retention loops
-- Build habit-forming product
-
-## Workflow
-
-1. **Growth Loops** — Map self-reinforcing loops where output becomes input (uses `growth-loops` skill)
-
-2. **Hooked Model** — Design habit loops (Trigger → Action → Reward → Investment) (uses `hooked-model` skill)
-
-3. **Product-Led Growth** — Structure self-serve acquisition and activation (uses `product-led-growth` skill)
-
-4. **Hierarchy of Engagement** — Map core action → accruing benefits → mounting loss (uses `hierarchy-of-engagement` skill)
-
-## Usage
-
-```
-/pmprompt:growth [product]
-```
-
-**Example:**
-```
-/pmprompt:growth Project management tool for agencies
-```
-
-## Output
-
-- 3-5 growth loop designs (viral, content, paid, sales)
-- Hooked model breakdown (habit formation)
-- PLG motion (acquire → activate → monetize)
-- Engagement hierarchy (retention mechanics)
-
-## Next Steps After /pmprompt:growth
-
-- Prioritize loops by feasibility + impact
-- Build instrumentation for loop metrics
-- Run experiments on top 2 loops
+Return 3-5 growth loop options, a habit-loop breakdown, the PLG motion, and retention mechanics with first experiments. If `$ARGUMENTS` is empty, ask for the product and current growth motion. Do not invent CAC, retention, or conversion baselines.

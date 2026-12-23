@@ -1,20 +1,27 @@
 ---
 name: ab-test-designer
-description: "Design robust A/B test experiments. Use when testing a new feature, validating a hypothesis, or optimizing conversion rates."
+description: "Designs rigorous A/B tests with a falsifiable hypothesis, one primary metric, sample size, guardrails, and a pre-registered decision rule. Use when planning, sizing, or reviewing an A/B test."
 argument-hint: "[feature/change to test]"
 ---
 
 # A/B Test Designer
 
 ## When to Use
+
 - Testing a new feature or design variation
 - Validating a hypothesis before full rollout
 - Optimizing conversion rates or key metrics
 - Choosing between multiple design approaches
 - Need to make a data-driven decision on a change
 
-## What This Skill Does
-Designs a rigorous A/B test with a falsifiable hypothesis, one primary metric, sample size and duration, variants, guardrails, and a pre-registered decision rule.
+## When Not to Use
+
+- Low-traffic or pre-launch questions where an A/B test is impractical — use `trustworthy-experiments` for pretotypes and other cheap tests
+- Interpreting a suspicious or invalid result — use `trustworthy-experiments`
+
+## Related Skills
+
+Use `trustworthy-experiments` when interpreting results, checking validity, or handling SRM or peeking problems.
 
 ## Process
 
@@ -31,6 +38,7 @@ Designs a rigorous A/B test with a falsifiable hypothesis, one primary metric, s
 Hypothesis, primary metric, secondary and guardrail metrics, sample size and duration with calculation, control and variant definitions, risks, analysis plan, and decision criteria.
 
 ## Best Practices
+
 - Start with a clear, falsifiable hypothesis
 - Choose one primary metric to avoid multiple comparison issues
 - Calculate sample size upfront based on expected effect size
@@ -40,13 +48,21 @@ Hypothesis, primary metric, secondary and guardrail metrics, sample size and dur
 - Monitor guardrail metrics (revenue, errors, performance)
 
 ## Guardrails
+
 - Do not invent baselines, traffic, or MDE; label assumptions clearly.
 - Never accept a result that stopped early on a peek or failed an SRM check at face value.
 - Do not run more variants or segment cuts than the sample can support.
 
 ## Example
+
 **Input:** Changing a checkout button from "Continue" to "Pay now" with a 3.1% baseline conversion and about 40,000 weekly sessions.
 
 **Output:** Hypothesis that the clearer label raises checkout conversion; primary metric checkout conversion; guardrails refunds, support contacts, and AOV; sample size from the stated baseline and a chosen MDE; duration in full weeks; control/variant definitions; pre-registered significance threshold and decision criteria.
 
 Use the `trustworthy-experiments` skill when you also need to interpret results, check validity, or redesign around SRM or peeking problems.
+
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
