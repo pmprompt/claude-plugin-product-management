@@ -24,13 +24,13 @@ Commands are workflow orchestrators that chain multiple skills together into end
 
 ## Design Pattern
 
-Each command file includes:
-- **What It Does** — One-line summary
-- **When to Use** — Specific use cases
-- **Workflow** — Step-by-step skill chain
-- **Usage** — Example invocation
-- **Output** — What you'll get
-- **Next Steps** — Suggested follow-on commands
+Each command file is a concise orchestrator:
+- Frontmatter with `description` and `argument-hint`
+- A short workflow that names the skills to use and their order
+- `$ARGUMENTS` passed from the user's invocation
+- A clear output summary and suggested next commands
+
+Skills own the detailed process, output format, and guardrails; commands chain them and do not duplicate framework instructions.
 
 ## Invoking Commands
 

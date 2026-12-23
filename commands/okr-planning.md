@@ -3,53 +3,8 @@ description: "Focused OKR creation aligned with company objectives."
 argument-hint: "[team and context]"
 ---
 
-# /pmprompt:okr-planning — OKR Planning Workflow
+Create focused OKRs for the team and context in `$ARGUMENTS`.
 
-Focused OKR creation aligned with company objectives.
+Use the `okrs` skill. Start from company objectives and strategy, define one ambitious qualitative objective for the quarter (or explain the tradeoff and explicit priority order if multiple themes are kept), write 2-3 measurable outcome-based key results with baselines and targets, keep initiatives separate, and set confidence, dependencies, blockers, and a weekly check-in cadence.
 
-## What It Does
-
-Creates one focused team objective per quarter with 2-3 outcome-based key results, confidence, and a check-in cadence.
-
-## When to Use
-
-- Quarterly or annual planning cycle
-- New team forming
-- OKRs feel disconnected from strategy
-- Need better measurement discipline
-
-## Workflow
-
-1. **Company Context** — Understand top-level company OKRs and strategy (uses `okrs` skill)
-
-2. **Team Objective** — Define one ambitious, qualitative objective for the quarter; if the user wants multiple themes, explain the tradeoff and make priority order explicit (uses `okrs` skill)
-
-3. **Key Results** — Write 2-3 measurable, outcome-based key results with baselines and targets; keep initiatives separate (uses `okrs` skill)
-
-4. **Confidence & Dependencies** — Assess confidence, dependencies, and blockers (uses `okrs` skill)
-
-## Usage
-
-```
-/pmprompt:okr-planning [team and context]
-```
-
-**Example:**
-```
-/pmprompt:okr-planning Product team for B2B SaaS, company objective is expand into enterprise
-```
-
-## Output
-
-- 1 team Objective (or explicit tradeoff if multiple themes are kept)
-- 2-3 Key Results with baseline → target
-- Separate initiatives list
-- Confidence levels (consistent scale, e.g. 1-10)
-- Dependencies and blockers
-- Weekly check-in and quarterly retrospective cadence
-
-## Next Steps After /pmprompt:okr-planning
-
-- Review with team and manager
-- Align with cross-functional partners
-- Set up weekly progress tracking
+Return the objective, key results with baseline -> target, separate initiatives, confidence and dependencies, and the check-in cadence. If `$ARGUMENTS` is empty, ask for the team, time period, and company context. Do not invent baselines or targets; mark missing data as placeholders.

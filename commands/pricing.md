@@ -3,51 +3,9 @@ description: "Design pricing that captures value and validates willingness to pa
 argument-hint: "[product or feature]"
 ---
 
-# /pmprompt:pricing — Pricing Strategy Workflow
+Design pricing for the product or feature in `$ARGUMENTS`.
 
-Design pricing that captures value and validates willingness to pay.
+1. Use the `monetizing-innovation` skill to choose the target segment, value metric, pricing model, and Good/Better/Best packaging.
+2. Define the willingness-to-pay research plan (for example Van Westendorp, conjoint, purchase-intent interviews, or price tests).
 
-## What It Does
-
-Chains value-based pricing frameworks, packaging strategy, and validation experiments.
-
-## When to Use
-
-- New product pricing
-- Repricing existing product
-- Adding new tier or plan
-- Unclear what customers will pay
-
-## Workflow
-
-1. **Monetizing Innovation** — Design pricing before product (4 types: Feature Shocks, Minivations, Hidden Gems, Decoys) (uses `monetizing-innovation` skill)
-
-2. **Value Metric** — Identify the metric that scales with customer value (uses `monetizing-innovation` skill)
-
-3. **Packaging Strategy** — Design Good/Better/Best tiers (uses `monetizing-innovation` skill)
-
-4. **Willingness-to-Pay Validation** — Design Van Westendorp or conjoint experiments (uses `monetizing-innovation` skill)
-
-## Usage
-
-```
-/pmprompt:pricing [product or feature]
-```
-
-**Example:**
-```
-/pmprompt:pricing API analytics platform for SaaS companies
-```
-
-## Output
-
-- Recommended pricing type and value metric
-- 3-tier packaging (feature allocation)
-- Pricing validation experiment design
-- Competitive pricing analysis
-
-## Next Steps After /pmprompt:pricing
-
-- Run willingness-to-pay research
-- Test pricing with early customers
-- Monitor price elasticity and churn
+Return the recommended pricing type and value metric, a 3-tier packaging table, and a pricing validation plan. Treat all price points as hypotheses; do not invent competitor prices or willingness-to-pay data. If `$ARGUMENTS` is empty, ask for the product or feature.

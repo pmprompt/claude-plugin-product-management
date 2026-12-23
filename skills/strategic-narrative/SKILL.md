@@ -1,21 +1,11 @@
 ---
 name: strategic-narrative
-description: Use when asked to "strategic narrative", "Andy Raskin", "tell our company story", "write a pitch deck", "explain why customers should care", or "movement narrative". Helps craft compelling narratives that define movements rather than just selling products. The Strategic Narrative framework (created by Andy Raskin) transforms pitches from feature lists into stories about change.
+description: "Crafts a strategic narrative using Andy Raskin's sequence: name the market shift, show who wins, introduce the product as the way to win, and draft opening slides. Use for sales decks, company stories, or pitch narratives."
 ---
 
 # Strategic Narrative
 
-## What It Is
-
-Strategic Narrative is a framework for crafting the one story that drives everything: sales, marketing, product, fundraising, and recruiting. The core insight: **don't pitch your product as the solution to a problem — position it as the path to winning a new game the world is playing.**
-
-The traditional pitch structure is what Andy Raskin calls "the arrogant doctor": You have a problem, I have a solution, let me tell you why mine is better. This sets you up for feature comparison and bragging.
-
-Strategic Narrative flips this entirely. Instead of leading with pain points, you lead with a shift in the world — from an old game to a new game. You're not selling a treatment; you're defining a movement and inviting people to join.
-
-**The key shift:** Move from "Here's your problem, here's our solution" to "The world has changed, here's how winners are playing, and we'll help you win."
-
-## When to Use It
+## When to Use
 
 Use Strategic Narrative when you need to:
 
@@ -29,12 +19,16 @@ Use Strategic Narrative when you need to:
 
 **Best fit:** B2B enterprise technology companies with complex products and group buying decisions.
 
-## When Not to Use It
+## When Not to Use
 
 - **Simple consumer purchases** — people comparing specs on a shelf
 - **Pure commodity products** — where price truly is the only differentiator
 - **Products with no real choice** — employer-mandated software
 - **Very early stage** — before you've talked to customers
+
+## Related Skills
+
+Use `positioning-canvas` first when competitive alternatives and category are still unclear.
 
 ## Process
 
@@ -59,12 +53,12 @@ A 5-part outline with a drafted opening (headline slide plus the first 2-3 slide
 - Do not lead with product features or "we're better than X."
 - Keep the buyer or customer as the hero, not your company.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**From Andy Raskin:**
-- "The Greatest Sales Deck I've Ever Seen" — the viral post analyzing Zuora's deck
-- The Bigger Narrative podcast
+## Background and Further Reading
 
-**Related Reading:**
-- *Story* by Robert McKee
-- *Building a StoryBrand* by Donald Miller
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

@@ -1,19 +1,11 @@
 ---
 name: growth-loops
-description: Use when asked to "growth loops", "build a growth engine", "design a viral loop", "create a content loop", "move beyond paid acquisition", or "why isn't growth compounding". Helps design self-reinforcing growth systems where output becomes input. The Growth Loops framework (from Brian Balfour / Reforge and Elena Verna) shifts thinking from linear funnels to compounding loops.
+description: "Designs self-reinforcing growth loops where output becomes input, with loop metrics and bottleneck analysis. Use when moving beyond paid acquisition, designing viral or content loops, or asking why growth is not compounding."
 ---
 
 # Growth Loops
 
-## What It Is
-
-Growth Loops is a framework for building sustainable, compounding growth. The core insight: **the best growth systems are loops, not funnels — where the output of one cycle becomes the input for the next.**
-
-Traditional growth thinking focuses on funnels: acquire users at the top, optimize conversion through stages, and measure output at the bottom. But funnels are linear. You pour effort in, you get results out, and then you start over. Loops are different: each cycle generates the fuel for the next cycle.
-
-The key shift: Move from asking "How do we get more users?" to asking "How does each user we acquire generate more users?"
-
-## When to Use It
+## When to Use
 
 Use Growth Loops when you need to:
 
@@ -25,12 +17,16 @@ Use Growth Loops when you need to:
 - **Diagnose why your "growth team" isn't producing results**
 - **Plan how to capitalize on new distribution platforms** (like ChatGPT)
 
-## When Not to Use It
+## When Not to Use
 
 - You haven't validated that anyone wants your product (find PMF first)
 - You're optimizing micro-conversions without a growth model
 - You're looking for "growth hacks" rather than systematic growth
 - Your product has no natural mechanism for users to generate more users
+
+## Related Skills
+
+Use `product-led-growth` for the self-serve motion, and `pmf-survey` to confirm fit before scaling.
 
 ## Process
 
@@ -49,18 +45,12 @@ A text loop diagram (Input -> Action -> Output -> Re-entry), a table of candidat
 - Do not call a paid channel a growth loop unless its output genuinely re-enters as input.
 - Do not invent CAC, virality coefficients, or conversion numbers; label assumptions.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Reforge Programs:**
-- Growth Series — the comprehensive deep dive
-- Product-Led Growth course — PLG and PLS specifics
+## Background and Further Reading
 
-**Key Thinkers:**
-- Brian Balfour (Reforge) — loops framework, platform cycles
-- Elena Verna — product-led sales, PQA, B2B growth
-- Casey Winters — kindle vs. fire strategies
-
-
-## Further Reading
-
-- [Growth Loops](https://www.productcompass.pm/p/growth-loops)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

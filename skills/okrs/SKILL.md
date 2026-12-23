@@ -1,19 +1,11 @@
 ---
 name: okrs
-description: Use when asked to "set OKRs", "objectives and key results", "quarterly OKR planning", "align objectives", "measure OKR progress", or "focus priorities with OKRs". Helps teams focus on what matters most and create a cadence of progress. The OKR framework (originated by Andy Grove at Intel, popularized by John Doerr at Google) creates alignment, focus, and learning cycles. Christina Wodtke's Radical Focus approach emphasizes simplicity and avoiding common pitfalls.
+description: "Creates focused OKRs with one ambitious objective and 2-3 outcome-based key results, plus a check-in cadence and pitfalls. Use when setting quarterly objectives and key results or aligning priorities."
 ---
 
 # OKRs (Objectives and Key Results)
 
-## What It Is
-
-OKRs are a goal-setting framework that creates focus, alignment, and a learning cycle for teams and organizations. The core insight: **set one ambitious objective per quarter with 2-3 measurable key results, then check in weekly to maintain focus.**
-
-The key shift: Move from tracking activities ("What are we doing?") to tracking outcomes ("What progress are we making toward our goals?").
-
-OKRs are a vitamin, not a medicine. They supercharge companies that already have their fundamentals in place (strategy, empowered teams, psychological safety). They won't fix broken organizations - they'll just reveal what's broken.
-
-## When to Use It
+## When to Use
 
 Use OKRs when you need to:
 
@@ -24,12 +16,16 @@ Use OKRs when you need to:
 - **Scale leadership** so founders/executives don't need to micromanage
 - **Accelerate progress** by avoiding the "peanut butter" problem of spreading effort too thin
 
-## When Not to Use It
+## When Not to Use
 
 - You don't have a clear strategy (OKRs reveal missing strategy, they don't replace it)
 - Your company lacks psychological safety
 - You want to track ALL the work (OKRs are for priorities, not comprehensive task lists)
 - Teams aren't empowered to decide HOW to achieve outcomes
+
+## Related Skills
+
+Use `opportunity-solution-trees` to discover the outcome, and `shaping` to frame the work that will move it.
 
 ## Process
 
@@ -48,15 +44,16 @@ For each objective: Objective, 2-3 Key Results with baseline -> target, owner on
 - Never invent baselines, targets, or metrics; mark missing data and name the question that would fill it.
 - Keep initiatives out of key results.
 
-## Resources
+## Example
 
-**Books:**
-- *Radical Focus* (2nd Edition) by Christina Wodtke
-- *Measure What Matters* by John Doerr
-- *High Output Management* by Andy Grove
+See [references/example.md](references/example.md) for a synthetic worked example.
 
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-## Further Reading
+## Background and Further Reading
 
-- [Okr Generator For Pms](https://pmprompt.com/blog/okr-generator-for-pms)
-- [Okrs Radical Focus](https://www.productcompass.pm/p/okrs-radical-focus)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

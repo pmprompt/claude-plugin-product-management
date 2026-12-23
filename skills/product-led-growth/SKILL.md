@@ -1,19 +1,11 @@
 ---
 name: product-led-growth
-description: Use when asked about "product-led growth", "PLG strategy", "self-serve growth", "freemium model", "free trial design", "product-led sales", "PQL", or "bottoms-up growth". Helps design and optimize product-led growth motions where the product drives acquisition, activation, and monetization. Based on frameworks from Elena Verna and Hila Qu.
+description: "Designs product-led growth motions: freemium, free trial, or reverse trial, activation, value limits, PQLs, and product-led sales handoff. Use for PLG strategy, self-serve growth, or free-trial questions."
 ---
 
 # Product-Led Growth (PLG)
 
-## What It Is
-
-Product-Led Growth is a go-to-market strategy where the product itself drives acquisition, activation, retention, and monetization. Instead of relying on sales to close deals before users can try the product, PLG lets users experience value first and buy later.
-
-The core insight: **In PLG, the product does the selling.** Users sign up, experience value through self-serve, and either convert themselves or become qualified leads for sales.
-
-PLG is fundamentally **Data-Led Growth (DLG)**. When you give away a free product, you get two things in exchange: broader reach (lower barrier to entry) and usage data that tells you which features correlate with conversion and retention. Without this data foundation, you're giving away your product for nothing.
-
-## When to Use It
+## When to Use
 
 Use PLG frameworks when you need to:
 
@@ -25,13 +17,17 @@ Use PLG frameworks when you need to:
 - **Build a hybrid PLG + sales motion** (product-led sales)
 - **Diagnose why free users aren't converting** to paid
 
-## When Not to Use It
+## When Not to Use
 
 - **Highly complex products requiring customization**
 - **Very small addressable market**
 - **No individual use case exists**
 - **You lack data infrastructure**
 - **You want instant revenue impact** — PLG takes 12+ months
+
+## Related Skills
+
+Use `growth-loops` to design compounding acquisition loops, and `pmf-survey` to check fit first.
 
 ## Process
 
@@ -51,18 +47,12 @@ PLG fit verdict, motion comparison and recommendation, activation definition, fr
 - Do not force PLG if time to value is long or the buyer requires enterprise sales; say so.
 - Do not invent conversion benchmarks or usage data.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**People to follow:**
-- Elena Verna (Substack, LinkedIn) — PLG, PLS, growth strategy
-- Hila Qu — PLG implementation, activation, growth teams
+## Background and Further Reading
 
-**Tools mentioned:**
-- Product analytics: Amplitude, Mixpanel, PostHog
-- Experimentation: Optimizely, Amplitude Experiment, Eppo
-- PLS platforms: Pocus, Endgame, Correlated
-
-
-## Further Reading
-
-- [Product Led Growth](https://www.productcompass.pm/p/product-led-growth)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

@@ -1,21 +1,11 @@
 ---
 name: seven-powers
-description: Use when asked to "7 Powers", "build a competitive moat", "analyze defensibility", "find sustainable advantage", "economic moats", or "Hamilton Helmer framework". Helps identify durable competitive advantages. The 7 Powers framework (created by Hamilton Helmer) reveals the economic structures that protect business value from competition.
+description: "Evaluates Hamilton Helmer's 7 Powers for durable competitive advantage by separating benefits from barriers, checking stage timing, and identifying where to invest. Use for moat analysis, defensibility, or sustainable advantage."
 ---
 
 # 7 Powers: The Foundations of Business Strategy
 
-## What It Is
-
-7 Powers is a framework for understanding sustainable competitive advantage. The core insight: **Business value comes from possessing an attribute that produces higher returns than competitors AND a barrier that prevents competitors from arbitraging it away.**
-
-Power = Benefit + Barrier
-
-Warren Buffett famously said: "In business, I look for economic castles protected by unbreachable moats." Power is understanding what makes something a castle (the benefit) versus a shack, and what makes the moat unbreachable (the barrier).
-
-The key shift: Move from asking "What's our competitive advantage?" to asking "What economic structure creates durable differential returns?"
-
-## When to Use It
+## When to Use
 
 Use 7 Powers when you need to:
 
@@ -27,12 +17,16 @@ Use 7 Powers when you need to:
 - **Plan second acts** (new business lines that could develop power)
 - **Win market share battles** in high-growth phases
 
-## When Not to Use It
+## When Not to Use
 
 - You don't have product-market fit yet
 - The business is purely commodity with no differentiation possible
 - You want to justify a strategy you've already decided on
 - You're optimizing operations (power is about structure, not execution)
+
+## Related Skills
+
+Use `competitive-analysis-framework` for competitor mapping before assessing powers.
 
 ## Process
 
@@ -51,14 +45,12 @@ A table: Power | Benefit | Barrier | Realistic now/later/not applicable | Eviden
 - Do not confuse a strength (great team, fast shipping) with a power that produces durable economic benefit.
 - Do not invent market share, margins, or competitor facts; label assumptions.
 
-## Resources
+## Checklist
+- [ ] Every section in Output Format is complete
+- [ ] Facts, assumptions, and open questions are labeled
+- [ ] No metrics, quotes, dates, or customer data were invented
+- [ ] Next step or handoff is clear
 
-**Books:**
-- *7 Powers* by Hamilton Helmer
-- *Good Strategy Bad Strategy* by Richard Rumelt
-- *Competition Demystified* by Bruce Greenwald
+## Background and Further Reading
 
-
-## Further Reading
-
-- [7 Powers](https://www.productcompass.pm/p/7-powers)
+See [references/background.md](references/background.md) for the framework overview, attribution sources, and further reading.

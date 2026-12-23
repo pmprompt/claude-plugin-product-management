@@ -21,6 +21,8 @@ This repository is a **Claude plugin** that packages product management skills.
 
 ## Style guidelines for skills
 
+- Follow [docs/skill-authoring.md](../docs/skill-authoring.md) and Anthropic's Skill authoring best practices: concise third-person descriptions, progressive disclosure into `references/`, required sections, and a verification checklist.
+- Keep skill files harness-neutral (reference skills by name, not `/pmprompt:` commands).
 - Use simple language.
 - Bias toward templates that produce **defensible artifacts**:
   - decision memos
