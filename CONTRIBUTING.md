@@ -58,6 +58,13 @@ python3 evals/product-management/check_cases.py
 claude plugin validate --strict .
 ```
 
+## Releasing
+
+1. Bump the version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, and `.codex-plugin/plugin.json`.
+2. Move the changelog entries from `[Unreleased]` into a `## [X.Y.Z] - YYYY-MM-DD` section.
+3. Merge to `main`. The Auto Release workflow creates the `vX.Y.Z` tag and GitHub Release once for that version.
+4. Optionally validate locally first: `python3 scripts/release.py validate --tag vX.Y.Z`.
+
 ## Submitting changes
 
 - Open a PR with:

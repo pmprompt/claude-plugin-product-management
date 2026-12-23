@@ -128,6 +128,12 @@ You can also install **pmprompt** from the added marketplace in the ChatGPT desk
 
 When you bump the version, change it in all three places: `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, and `.codex-plugin/plugin.json`.
 
+Releases are automatic on `main`: merging a commit whose manifest version has no matching tag triggers the **Auto Release** workflow, which validates the versions and `CHANGELOG.md` section, then creates and publishes the `vX.Y.Z` tag and GitHub Release. You can also push a `vX.Y.Z` tag manually to run the tag-triggered **Release** workflow. Validate locally with:
+
+```bash
+python3 scripts/release.py validate --tag vX.Y.Z --notes-file /tmp/notes.md
+```
+
 ## Evals
 
 `evals/product-management/` has a human-review eval set with at least one case for every skill (`cases.jsonl`) and a scoring rubric (`rubric.md`). The cases are harness-neutral, so the same plugin behavior can be checked in Claude Code, Cowork, Codex, or another agent workspace. Run `python3 evals/product-management/check_cases.py` to check that every skill has a case. Run `python3 scripts/validate_repo.py` (with `pyyaml` installed) to validate manifests, frontmatter, skill structure, progressive-disclosure references, the README skill table, command docs, and links.
