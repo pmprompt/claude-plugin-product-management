@@ -3,7 +3,7 @@ description: "Fast, rigorous validation before building."
 argument-hint: "[product or feature idea]"
 ---
 
-# /validate-idea — Idea Validation Workflow
+# /pmprompt:validate-idea — Idea Validation Workflow
 
 Fast, rigorous validation before building.
 
@@ -31,12 +31,12 @@ Chains JTBD discovery, assumption testing, and experiment design to validate whe
 ## Usage
 
 ```
-/validate-idea [product or feature idea]
+/pmprompt:validate-idea [product or feature idea]
 ```
 
 **Example:**
 ```
-/validate-idea Notion template marketplace for product managers
+/pmprompt:validate-idea Notion template marketplace for product managers
 ```
 
 ## Output
@@ -46,8 +46,8 @@ Chains JTBD discovery, assumption testing, and experiment design to validate whe
 - 3-5 pretotype experiments
 - PMF measurement plan
 
-## Next Steps After /validate-idea
+## Next Steps After /pmprompt:validate-idea
 
 - Run top 2-3 experiments
-- If validated: `/strategy` → `/write-prd`
+- If validated: `/pmprompt:strategy` → `/pmprompt:write-prd`
 - If invalidated: pivot or kill

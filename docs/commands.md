@@ -6,19 +6,19 @@ Commands are workflow orchestrators that chain multiple skills together into end
 
 | Command | Purpose | Skills Used |
 |---------|---------|-------------|
-| `/discover` | Product discovery (OST → experiments) | opportunity-solution-trees, trustworthy-experiments, feature-prioritization-assistant |
-| `/strategy` | Product strategy (positioning → narrative) | positioning-canvas, seven-powers, strategic-narrative |
-| `/write-prd` | PRD creation | prd-writer |
-| `/plan-launch` | Launch planning (positioning → metrics) | positioning-canvas, pmf-survey, okrs |
-| `/validate-idea` | Idea validation (JTBD → experiments) | jobs-to-be-done, trustworthy-experiments, pmf-survey |
-| `/growth` | Growth strategy (loops → retention) | growth-loops, hooked-model, product-led-growth, hierarchy-of-engagement |
-| `/pricing` | Pricing strategy (value metric → validation) | monetizing-innovation |
-| `/competitive-intel` | Competitive analysis (landscape → differentiation) | competitive-analysis-framework, seven-powers, positioning-canvas |
-| `/okr-planning` | OKR creation | okrs |
+| `/pmprompt:discover` | Product discovery (OST → experiments) | opportunity-solution-trees, trustworthy-experiments |
+| `/pmprompt:strategy` | Product strategy (positioning → narrative) | positioning-canvas, seven-powers, strategic-narrative |
+| `/pmprompt:write-prd` | PRD creation | prd-writer |
+| `/pmprompt:plan-launch` | Launch planning (positioning → metrics) | positioning-canvas, pmf-survey, okrs |
+| `/pmprompt:validate-idea` | Idea validation (JTBD → experiments) | jobs-to-be-done, trustworthy-experiments, pmf-survey |
+| `/pmprompt:growth` | Growth strategy (loops → retention) | growth-loops, hooked-model, product-led-growth, hierarchy-of-engagement |
+| `/pmprompt:pricing` | Pricing strategy (value metric → validation) | monetizing-innovation |
+| `/pmprompt:competitive-intel` | Competitive analysis (landscape → differentiation) | competitive-analysis-framework, seven-powers, positioning-canvas |
+| `/pmprompt:okr-planning` | OKR creation | okrs |
 
 ## How Commands Work
 
-1. **User invokes command** with `/command-name [context]`
+1. **User invokes command** with `/pmprompt:command-name [context]`
 2. **Command chains skills** in a specific sequence
 3. **Output suggests next steps** (other commands to run)
 
@@ -36,22 +36,22 @@ Each command file includes:
 
 ### In Claude Code/Cowork
 ```
-/discover AI meeting summarizer
+/pmprompt:discover AI meeting summarizer
 ```
 
 ### In natural conversation
 ```
 "Help me with product discovery for an AI meeting summarizer"
 ```
-(Claude will recognize the intent and suggest `/discover`)
+(Claude will recognize the intent and suggest `/pmprompt:discover`)
 
 ### Chaining commands
 ```
-/discover AI meeting summarizer
+/pmprompt:discover AI meeting summarizer
 # After reviewing output:
-/strategy AI meeting tools market
-/write-prd Smart transcription with action items
-/plan-launch AI meeting assistant
+/pmprompt:strategy AI meeting tools market
+/pmprompt:write-prd Smart transcription with action items
+/pmprompt:plan-launch AI meeting assistant
 ```
 
 ## Creating New Commands

@@ -3,17 +3,6 @@ name: positioning-canvas
 description: Use when asked to "position my product", "positioning canvas", "differentiate from competitors", "figure out our category", "repositioning", or "why customers should pick us". Helps define competitive alternatives, differentiated value, target customers, and market category. April Dunford's positioning framework from "Obviously Awesome" makes your product's value obvious to the right customers.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Positioning Canvas
 
 ## What It Is
@@ -53,6 +42,27 @@ Use Positioning Canvas when you need to:
 - **You're pre-product-market-fit** — Keep positioning loose until you see patterns in who loves you and why.
 - **You want to validate a hypothesis** — Positioning captures what's true today based on evidence.
 - **You're only focused on messaging** — Positioning is an input to messaging, not messaging itself.
+
+## Process
+
+Follow April Dunford's sequence in order:
+
+1. **Competitive alternatives.** What would the target customer actually do if your product did not exist? Include spreadsheets, manual work, agencies, and doing nothing, not only named competitors.
+2. **Unique attributes.** What capabilities or properties do you have that those alternatives lack? Stick to facts.
+3. **Value.** What benefit does each attribute enable for the customer? Translate features into outcomes and business impact.
+4. **Best-fit customers.** Which customers care most about that value (segment, trigger, characteristics)? Who would see the difference immediately?
+5. **Market category.** Choose an existing category, a subsegment, or a new category that makes the value obvious. State the category context the buyer needs.
+6. **Trend / why now (optional).** Note any market shift that makes the positioning timely.
+7. **Draft a positioning statement.** For [best-fit customer] who [underserved need], [product] is a [category] that [differentiated value]. Unlike [alternatives], we [unique attributes].
+
+## Output Format
+
+A filled canvas (Competitive alternatives | Unique attributes | Value | Best-fit customers | Market category), a positioning statement, and 2-3 messaging implications.
+
+## Guardrails
+
+- Do not start with a tagline or category and work backward; the order matters.
+- Do not invent competitor facts or customer research. Use only supplied evidence or mark assumptions.
 
 ## Resources
 

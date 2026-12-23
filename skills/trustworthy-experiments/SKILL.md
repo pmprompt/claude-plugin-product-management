@@ -3,17 +3,6 @@ name: trustworthy-experiments
 description: Use when asked to "run an A/B test", "design an experiment", "check statistical significance", "trust our results", "avoid false positives", or "experiment guardrails". Helps design, run, and interpret controlled experiments correctly. Based on Ronny Kohavi's framework from "Trustworthy Online Controlled Experiments".
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Trustworthy Experiments
 
 ## What It Is
@@ -48,6 +37,26 @@ Don't use controlled experiments when:
 - **There's no real user choice** — Employer-mandated software
 - **You need immediate decisions** — Experiments need time
 - **The metric can't be measured** — No experiment without observable outcomes
+
+## Process
+
+1. **State the decision and the assumption.** Write the decision this test informs and the riskiest assumption (Value, Usability, Viability, or Feasibility). If the product is pre-launch or traffic is too low for a reliable A/B test, choose a cheap pretotype (landing page, fake door, concierge, wizard-of-oz, pre-order, prototype test). Rank assumptions by impact x risk.
+2. **Pick the OEC and guardrails before launch.** Choose one Overall Evaluation Criterion, secondary metrics, and guardrail metrics (revenue, latency, crashes, refunds, churn). Define the unit of randomization and the eligible population.
+3. **Size the test.** Use the baseline rate, the smallest meaningful effect (MDE), a two-sided alpha (typically 0.05), and power (typically 0.80). Report the sample size per variant, the implied runtime in whole weekly cycles, and the traffic assumption. Show the inputs and the calculation; never hand-wave a sample size.
+4. **Pre-register the analysis.** Decide the significance threshold, stopping rules, segments, and ship/no-ship criteria in writing before launch. Do not peek or stop on significance. If peeking is required, use a method designed for it (sequential testing or fixed-horizon alpha spending).
+5. **Run validity checks.** Test the 50/50 split for a sample ratio mismatch (SRM), verify exposure and logging, check for novelty and primacy effects, seasonality, multiple comparisons, and whether treatment contaminated control (SUTVA).
+6. **Interpret against Twyman's Law.** Flag any surprisingly large or too-good-to-be-true result and investigate SRM, bots, outliers, or instrumentation first. Consider an A/A test or holdout when platform data is suspect. Separate statistical significance from practical significance.
+7. **Make the call.** Recommend ship, no-ship, or rerun with the metric movement, caveats, and next step.
+
+## Output Format
+
+Return: **Decision and assumption**, **Experiment design** (unit, population, variants), **Metrics** (OEC, secondary, guardrails), **Sample size and duration** (inputs and calculation), **Pre-registered analysis plan**, **Risks and validity checks**, **Result interpretation** (when data is supplied), and **Recommendation**.
+
+## Guardrails
+
+- Show the arithmetic behind sample sizes and p-values; do not invent baselines, conversion rates, or traffic. Ask for them or mark them unknown.
+- If the user supplies a result with an SRM, peeking, or early stop, do not accept it at face value.
+- Confidence intervals and practical impact matter more than a p-value alone.
 
 ## Resources
 

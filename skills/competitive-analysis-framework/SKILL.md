@@ -4,17 +4,6 @@ description: "Create detailed competitive analysis and positioning. Use when lau
 argument-hint: "[your product] [competitor 1] [competitor 2] [competitor 3]"
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Competitive Analysis Framework
 
 ## When to Use
@@ -25,47 +14,31 @@ This skill implements a proven product management framework. The approach combin
 - Understanding competitive threats and advantages
 
 ## What This Skill Does
-Creates comprehensive competitive analysis covering features, positioning, strengths, weaknesses, and identifies differentiation opportunities.
+Produces a competitive analysis across explicit dimensions, profiles each competitor, and turns the findings into differentiation opportunities, positioning options, and feature priorities.
 
-## Instructions
-Help me create a comprehensive competitive analysis for [your product] by:
+## Process
 
-1. Identifying key comparison dimensions:
-   - Core features and capabilities
-   - Pricing strategy and model
-   - Target market and ideal customer
-   - Technology stack and architecture
-   - UX/UI approach and design philosophy
-   - Go-to-market strategy
+1. **Set the scope.** Identify our product, target customer and segment, and the 3-5 most direct competitors (plus relevant emerging players or substitutes). Include what customers would do instead of any competitor if that matters.
+2. **Pick comparison dimensions.** For example: core features and capabilities, pricing model, target customer, UX/design approach, go-to-market, integrations/ecosystem, and technology where relevant.
+3. **Profile each competitor.** For each: value proposition, market positioning, strengths, weaknesses, and gaps versus our product. Mark any competitor fact that needs verification instead of inventing pricing, metrics, or roadmap claims.
+4. **Compare and synthesize.** Use a comparison matrix where possible. Identify where competitors are strong, where they are weak or absent, and which customer segments are underserved.
+5. **Recommend.** Turn the analysis into differentiation opportunities, 2-3 positioning options, feature priorities, and underserved segments. Rank recommendations by evidence and strategic fit.
 
-2. Analyzing these competitors:
-   [Competitor 1]
-   [Competitor 2]
-   [Competitor 3]
+## Output Format
 
-3. For each competitor, highlight:
-   - Unique value proposition
-   - Market positioning
-   - Key strengths
-   - Notable weaknesses
-   - Feature gaps compared to your product
-
-4. Providing recommendations:
-   - Differentiation opportunities
-   - Potential positioning strategies
-   - Feature priorities to stay competitive
-   - Market segments they're missing
-
-Your product context:
-[Describe your product, target users, and what you know about competitors]
+Scope and target segment; comparison matrix; per-competitor profiles (value prop, positioning, strengths, weaknesses, gaps); differentiation opportunities; positioning options; feature priorities; underserved segments; and a list of facts to verify.
 
 ## Best Practices
 - Focus on 3-5 direct competitors (not the whole market)
 - Include both established players and emerging startups
 - Look at actual product usage, not just marketing claims
 - Consider both feature parity and differentiation
-- Analyze pricing in c...
+- Analyze pricing in context of target segment and positioning
+- Label unverified competitor claims clearly
 
+## Guardrails
+- Do not invent competitor pricing, funding, features, or customer metrics; mark them as unverified or ask for sources.
+- The output is an analysis and set of options, not a single unsupported claim that we win.
 
 ## Further Reading
 

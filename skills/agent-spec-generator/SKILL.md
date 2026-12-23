@@ -4,17 +4,6 @@ description: "Write a production-ready spec for an AI agent: scope, tools and pe
 argument-hint: "[agent name or job to be done]"
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Agent Spec Generator
 
 An agent is software that decides its own next step and then takes it. That makes the spec different from a PRD: the hard part is not the screens, it is deciding what the agent is allowed to do without a person, when it must stop, and how you will know it is behaving. This skill interviews you first, then fills in a spec template that an engineering team can build against and a reviewer can sign.

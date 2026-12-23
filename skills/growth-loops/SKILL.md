@@ -3,17 +3,6 @@ name: growth-loops
 description: Use when asked to "growth loops", "build a growth engine", "design a viral loop", "create a content loop", "move beyond paid acquisition", or "why isn't growth compounding". Helps design self-reinforcing growth systems where output becomes input. The Growth Loops framework (from Brian Balfour / Reforge and Elena Verna) shifts thinking from linear funnels to compounding loops.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Growth Loops
 
 ## What It Is
@@ -42,6 +31,23 @@ Use Growth Loops when you need to:
 - You're optimizing micro-conversions without a growth model
 - You're looking for "growth hacks" rather than systematic growth
 - Your product has no natural mechanism for users to generate more users
+
+## Process
+
+1. **Distinguish loops from funnels.** A loop's output re-enters as a new input; a funnel leaks and depends on continuous spend. State the linear alternative you are replacing.
+2. **Map candidate loops** in the form **Input -> Action -> Output -> Re-entry**. Types include viral (word of mouth or invite), content/SEO, UGC, collaboration, and sales-led referral. For each, name the specific user action and how the output reaches a new user.
+3. **Name the metrics.** For each loop define cycle time, amplification/reinvestment (how much output becomes new input), retention of loop participants, and the current bottleneck. Estimate only when data exists.
+4. **Check fit.** Judge whether the loop matches existing user behavior and business model (for example B2B collaboration vs consumer UGC). Reject loops that depend on behavior users will not do.
+5. **Pick and instrument.** Recommend the loop to invest in first, the experiment to test it, and the metrics to instrument.
+
+## Output Format
+
+A text loop diagram (Input -> Action -> Output -> Re-entry), a table of candidates with fit and bottleneck, and a first-investment recommendation with leading metrics.
+
+## Guardrails
+
+- Do not call a paid channel a growth loop unless its output genuinely re-enters as input.
+- Do not invent CAC, virality coefficients, or conversion numbers; label assumptions.
 
 ## Resources
 

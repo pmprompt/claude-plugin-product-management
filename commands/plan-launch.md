@@ -3,7 +3,7 @@ description: "End-to-end launch planning from positioning to post-launch metrics
 argument-hint: "[product or feature]"
 ---
 
-# /plan-launch — Product Launch Workflow
+# /pmprompt:plan-launch — Product Launch Workflow
 
 End-to-end launch planning from positioning to post-launch metrics.
 
@@ -31,12 +31,12 @@ Chains positioning, messaging, launch tactics, and success metrics into a comple
 ## Usage
 
 ```
-/plan-launch [product or feature]
+/pmprompt:plan-launch [product or feature]
 ```
 
 **Example:**
 ```
-/plan-launch AI code review tool for engineering teams
+/pmprompt:plan-launch AI code review tool for engineering teams
 ```
 
 ## Output
@@ -46,8 +46,8 @@ Chains positioning, messaging, launch tactics, and success metrics into a comple
 - PMF measurement approach (40% benchmark)
 - Success dashboard (North Star + input metrics)
 
-## Next Steps After /plan-launch
+## Next Steps After /pmprompt:plan-launch
 
 - Execute launch plan
 - Run PMF survey at milestones
-- `/growth` — Design retention and growth loops
+- `/pmprompt:growth` — Design retention and growth loops

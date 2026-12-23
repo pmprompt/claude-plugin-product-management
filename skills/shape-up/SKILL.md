@@ -3,17 +3,6 @@ name: shape-up
 description: Use when asked to "shape up", "run a shaping session", "set an appetite", "scope a project without estimates", "betting table", or "ship in fixed cycles". Helps teams escape estimate-driven development and Scrum fatigue. The Shape Up method (created by Ryan Singer at Basecamp/37signals) uses fixed time boxes, variable scope, and collaborative shaping to ship meaningful work predictably.
 ---
 
-## Domain Context
-
-This skill implements a proven product management framework. The approach combines best practices from industry leaders and is designed for practical application in day-to-day PM work.
-
-## Input Requirements
-
-- Context about your product, feature, or problem
-- Relevant data, research, or constraints (recommended but optional)
-- Clear articulation of what you're trying to achieve
-
-
 # Shape Up
 
 ## What It Is
@@ -45,6 +34,24 @@ Use Shape Up when you need to:
 - You can't get engineering into shaping
 - Leadership isn't bought in
 - You're doing pure maintenance
+
+## Process
+
+1. **Set the appetite instead of estimating.** Decide how much time the problem is worth: a small batch (1-2 weeks for a small team) or a big batch (6 weeks). Do not ask "how long will it take?"
+2. **Shape at the right level.** Define the problem, boundaries, and a rough solution, not pixel-perfect specs. Leave room for the team to design and build. Use breadboarding or rough wireframes only as needed.
+3. **Find rabbit holes and no-gos.** Walk the workflow and list known risks, interdependencies, and features that would blow the appetite; explicitly exclude them.
+4. **Write the pitch:** Problem, Appetite, Solution, Rabbit holes, No-gos (plus expected success and why now if useful).
+5. **Explain the betting process.** Show how a betting table chooses pitches for the next cycle; fixed time, variable scope; teams get the whole cycle. If the work does not ship in the cycle, the default is to stop, or explicitly consider an extension or kill.
+6. **Watch for appendages and scope creep.** Cut or park anything that does not serve the core problem.
+
+## Output Format
+
+A Shape Up pitch with the five sections, an appetite, rabbit holes, no-gos, and a short "what happens if it doesn't ship" note.
+
+## Guardrails
+
+- Never turn the appetite into an estimate or a promise of scope.
+- Do not invent cycle dates, team size, or historical data; ask or mark unknown.
 
 ## Resources
 

@@ -4,6 +4,25 @@ All notable changes to this Claude plugin will be documented here.
 
 ## [Unreleased]
 
+### Added
+- Actionable process, output-format, and guardrail instructions in the framework skills that previously only summarized the concept, including `trustworthy-experiments`, `pmf-survey`, `jobs-to-be-done`, `okrs`, `positioning-canvas`, `seven-powers`, and the other reference-style skills.
+- `scripts/validate_repo.py` validates plugin manifest JSON and version agreement, strict YAML frontmatter for skills and commands, skill-name/folder matching, README skill-table sync, and namespaced command references in docs.
+- Plugin icon at `.claude-plugin/icon.png`.
+
+### Changed
+- Skill instructions now address the agent directly instead of using prompt-style "Help me..." templates (`ab-test-designer`, `competitive-analysis-framework`, `feature-prioritization-assistant`, `user-feedback-synthesizer`).
+- Removed the repeated generic Domain Context and Input Requirements boilerplate from skills.
+- `/pmprompt:okr-planning` now follows the `okrs` skill: one focused objective, 2-3 outcome-based key results, and separate initiatives.
+- `/pmprompt:discover` uses `trustworthy-experiments` for assumption prioritization, and commands now reference the `/pmprompt:` namespace consistently.
+- `docs/commands.md` uses namespaced command examples; `CONTRIBUTING.md` documents how to add commands; `.claude/CLAUDE.md` and `AGENTS.md` describe the full repo layout and validation workflow.
+- CI installs `pyyaml` and runs strict repository validation in addition to eval coverage checks.
+
+### Fixed
+- Truncated examples in `ab-test-designer`, `competitive-analysis-framework`, and `feature-prioritization-assistant`.
+- `check_cases.py` reports a clear error for JSON lines that are not objects.
+- Typo in the `agent-spec-generator:refund-agent` eval expected outcome.
+- README skill table now matches every skill description.
+
 ## [0.6.0] - 2026-12-22
 
 ### Added
