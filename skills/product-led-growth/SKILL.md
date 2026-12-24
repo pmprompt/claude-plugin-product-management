@@ -40,12 +40,16 @@ Use `growth-loops` to design compounding acquisition loops, and `pmf-survey` to 
 
 ## Output Format
 
-PLG fit verdict, motion comparison and recommendation, activation definition, free-tier limits, PQL definition, and metrics/dashboard plan.
+PLG fit verdict, motion comparison and recommendation, activation definition, free-tier limits, PQL definition, and metrics/dashboard plan. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Do not force PLG if time to value is long or the buyer requires enterprise sales; say so.
 - Do not invent conversion benchmarks or usage data.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

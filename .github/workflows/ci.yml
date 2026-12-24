@@ -29,3 +29,23 @@ jobs:
 
       - name: Check eval coverage
         run: python evals/product-management/check_cases.py
+
+      - name: Build release packages
+        run: python scripts/package.py --output-dir dist
+
+      - name: Verify release package contents
+        run: |
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          for name in ["pmprompt-claude-plugin", "pmprompt-chatgpt-codex", "pmprompt-claude-skills", "pmprompt-codex-skills"]:
+              matches = sorted(Path("dist").glob(f"{name}-v*.zip"))
+              assert matches, f"missing {name} zip"
+              with zipfile.ZipFile(matches[0]) as zf:
+                  names = zf.namelist()
+                  if name == "pmprompt-claude-skills":
+                      assert any(p.startswith("skills/") and p.endswith(".zip") for p in names), f"{name} has no skill zips"
+                  else:
+                      assert any(p.endswith("SKILL.md") for p in names), f"{name} has no skills"
+          print("release packages verified")
+          PY

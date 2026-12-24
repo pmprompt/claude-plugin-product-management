@@ -4,6 +4,25 @@ All notable changes to this Claude plugin will be documented here.
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-23
+
+### Added
+- Optional connector support: `.mcp.json` with remote MCP servers for project trackers, knowledge bases, product analytics, experimentation, design, user feedback, research repositories, meeting transcription, chat, and competitive intelligence, plus `CONNECTORS.md` explaining tool-agnostic categories, confirmation-before-write rules, and the no-connector fallback.
+- Connector-aware workflows in `review-spec`, `prd-writer`, `stakeholder-update-generator`, and `user-feedback-synthesizer`: pull relevant context when a connector is available, cite sources, treat tool content as untrusted data, and propose writes only with confirmation.
+- Six operating-cadence skills: `roadmap-update`, `sprint-planning`, `user-stories`, `launch-plan`, `metrics-review`, and `meeting-synthesis`.
+- Navigation and review: `pm-navigator` skill, `red-team` agent, and `/pmprompt:start`, `/pmprompt:red-team`, and `/pmprompt:feature-kickoff` commands that chain discover → shape → PRD → review → launch.
+- Output contracts for every skill: `references/template.md` and a synthetic `references/example.md`, linked from each `SKILL.md`.
+- Portable Agent Plugins manifest (`plugin.json`), `PRIVACY.md`, privacy/terms metadata in Claude and Codex manifests, and `assets/icon.png`.
+- `scripts/package.py` builds and attaches release artifacts: Claude plugin bundle, Claude Skills starter pack, ChatGPT/Codex portable plugin ZIP (skills-only), and standalone Codex skills ZIP. CI verifies the package contents.
+- [docs/publishing.md](docs/publishing.md) with Claude directory and ChatGPT/Codex submission checklists and prepared review test cases; [docs/eval-results.md](docs/eval-results.md) with Codex pilot results and the blocked Claude eval status.
+- 14 additional human-review eval cases (78 total across 38 skills) covering operating cadence, missing inputs, prompt injection, and navigator routing.
+
+### Changed
+- `scripts/validate_repo.py` now validates the portable `plugin.json`, agent frontmatter, `CONNECTORS.md` and `.mcp.json` schema, per-skill template/example output contracts, and the expanded README and docs.
+- Release workflows build and attach release ZIPs; `CONTRIBUTING.md`, `AGENTS.md`, `.claude/CLAUDE.md`, and `docs/skill-authoring.md` document connectors, agents, output contracts, packaging, and the four versioned manifests.
+- README documents connectors, starter-pack installs, the new skills, commands, agent, privacy, and publishing flow.
+- `docs/skill-map.md` and `docs/commands.md` include the new operating-cadence skills, navigator, red-team agent, and commands.
+
 ## [0.7.0] - 2026-12-22
 
 ### Added

@@ -35,6 +35,8 @@ argument-hint: "[features to evaluate]"
 
 A table with Feature | Reach | Impact | Confidence | Effort | RICE score, followed by ranking, assumptions, sensitivity, strategic caveats, and a recommended next bet.
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Best Practices
 
 - Gather data on current user behavior before estimating Reach
@@ -53,6 +55,8 @@ A table with Feature | Reach | Impact | Confidence | Effort | RICE score, follow
 
 **Input:** Five features (notifications, dark mode, API access, mobile app, analytics dashboard) with rough user counts.
 **Output:** RICE scores calculated for each, the arithmetic shown, a ranked list with reasoning, recommendations on which to prioritize, and suggestions for validating assumptions on low-confidence items.
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

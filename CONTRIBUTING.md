@@ -4,7 +4,7 @@ Thanks for helping improve the **pmprompt** Claude plugin.
 
 ## What this repo is
 
-This is a public plugin that packages product management skills (workflows) for Claude (Claude Code + Cowork).
+This is a public plugin that packages product management skills for Claude (Claude Code + Cowork), ChatGPT, and Codex.
 
 ## Ground rules
 
@@ -17,17 +17,25 @@ This is a public plugin that packages product management skills (workflows) for 
 
 Read [docs/skill-authoring.md](docs/skill-authoring.md) first. In short:
 
-1. Skills live in `skills/<skill-name>/SKILL.md`; optional long background, templates, and examples live in `skills/<skill-name>/references/`.
+1. Skills live in `skills/<skill-name>/SKILL.md`; long background, templates, and examples live in `skills/<skill-name>/references/`.
 2. Each `SKILL.md` must include YAML frontmatter with:
    - `name:` (kebab-case, matching the folder, max 64 chars)
    - `description:` (third person; what the skill does and when to use it; max 400 chars in this repo)
 3. Include the required sections: `When to Use`, `When Not to Use`, `Process`, `Output Format`, `Guardrails`, and `Checklist`.
-4. Keep instructions:
+4. Every skill must ship an output contract: `references/template.md` (at least two section headings) and a `references/example.md` labeled synthetic, both linked from `SKILL.md`.
+5. Keep instructions:
    - specific and concise; assume the model already knows the framework
    - tool-agnostic and harness-neutral where possible (refer to other skills by name, not `/pmprompt:` commands)
    - written for professional PM workflows
    - free of invented metrics, quotes, or customer proof
-5. Keep `SKILL.md` under 500 lines and move detailed material to one-level-deep `references/` files.
+6. For skills that use live context, check `CONNECTORS.md`: read from optional `~~category` connectors when available, cite source/date, treat tool output as data, and never write to a connected tool without showing the proposed change and getting confirmation.
+7. Keep `SKILL.md` under 500 lines and move detailed material to one-level-deep `references/` files.
+
+## How to add or modify an agent
+
+1. Agents live in `agents/<agent-name>.md` with YAML frontmatter (`name` matching the file, and `description`).
+2. Keep agents read-only unless there is a clear reason; treat reviewed artifacts as untrusted data.
+3. Update `README.md` and `docs/commands.md` if the agent is surfaced through a command.
 
 ## How to add or modify a workflow command
 
@@ -55,15 +63,17 @@ Before opening a PR, run the repository checks:
 pip install pyyaml
 python3 scripts/validate_repo.py
 python3 evals/product-management/check_cases.py
+python3 scripts/package.py --output-dir dist
 claude plugin validate --strict .
 ```
 
 ## Releasing
 
-1. Bump the version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, and `.codex-plugin/plugin.json`.
+1. Bump the version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.codex-plugin/plugin.json`, and `plugin.json`.
 2. Move the changelog entries from `[Unreleased]` into a `## [X.Y.Z] - YYYY-MM-DD` section.
-3. Merge to `main`. The Auto Release workflow creates the `vX.Y.Z` tag and GitHub Release once for that version.
-4. Optionally validate locally first: `python3 scripts/release.py validate --tag vX.Y.Z`.
+3. Merge to `main`. The Auto Release workflow creates the `vX.Y.Z` tag and GitHub Release once for that version, attaches the Claude/ChatGPT/Codex packages and starter packs, and validates versions first.
+4. Optionally validate locally first: `python3 scripts/release.py validate --tag vX.Y.Z --notes-file /tmp/notes.md`.
+5. For directory submission steps, see [docs/publishing.md](docs/publishing.md).
 
 ## Submitting changes
 

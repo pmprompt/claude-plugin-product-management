@@ -41,10 +41,16 @@ Use `shaping` to frame the problem before a sprint, and `trustworthy-experiments
 
 A sprint plan with goal, sprint questions, roles (Decider, Facilitator, Designer/Maker, customers), day-by-day agenda, prototype scope, Friday interview script, and success criteria.
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Guardrails
 
 - Keep the prototype fake but realistic; do not start building the real product.
 - Do not invent customer availability or research; flag missing prerequisites.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

@@ -38,12 +38,16 @@ Use `competitive-analysis-framework` for competitor mapping before assessing pow
 
 ## Output Format
 
-A table: Power | Benefit | Barrier | Realistic now/later/not applicable | Evidence or gap | Recommendation. End with the top 2-3 powers to build and what to measure.
+A table: Power | Benefit | Barrier | Realistic now/later/not applicable | Evidence or gap | Recommendation. End with the top 2-3 powers to build and what to measure. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Do not confuse a strength (great team, fast shipping) with a power that produces durable economic benefit.
 - Do not invent market share, margins, or competitor facts; label assumptions.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

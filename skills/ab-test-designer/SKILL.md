@@ -37,6 +37,8 @@ Use `trustworthy-experiments` when interpreting results, checking validity, or h
 
 Hypothesis, primary metric, secondary and guardrail metrics, sample size and duration with calculation, control and variant definitions, risks, analysis plan, and decision criteria.
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Best Practices
 
 - Start with a clear, falsifiable hypothesis
@@ -60,6 +62,8 @@ Hypothesis, primary metric, secondary and guardrail metrics, sample size and dur
 **Output:** Hypothesis that the clearer label raises checkout conversion; primary metric checkout conversion; guardrails refunds, support contacts, and AOV; sample size from the stated baseline and a chosen MDE; duration in full weeks; control/variant definitions; pre-registered significance threshold and decision criteria.
 
 Use the `trustworthy-experiments` skill when you also need to interpret results, check validity, or redesign around SRM or peeking problems.
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

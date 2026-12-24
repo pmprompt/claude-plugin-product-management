@@ -1,6 +1,6 @@
 {
   "name": "pmprompt",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Product management skills for Codex: PRDs, roadmaps, prioritization, positioning, and AI agent specs.",
   "author": {
     "name": "pmprompt",
@@ -9,6 +9,9 @@
   "homepage": "https://pmprompt.com/claude-product-management-plugin",
   "repository": "https://github.com/pmprompt/claude-plugin-product-management",
   "license": "MIT",
+  "privacyPolicyUrl": "https://pmprompt.com/privacy",
+  "termsOfServiceUrl": "https://pmprompt.com/terms",
+  "supportUrl": "https://pmprompt.com/contact",
   "keywords": [
     "codex",
     "codex-plugin",
@@ -33,6 +36,8 @@
       "Write"
     ],
     "websiteURL": "https://pmprompt.com/claude-product-management-plugin",
+    "privacyPolicyURL": "https://pmprompt.com/privacy",
+    "termsOfServiceURL": "https://pmprompt.com/terms",
     "defaultPrompt": [
       "Review this spec before engineering starts.",
       "Prioritize these roadmap options.",

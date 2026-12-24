@@ -41,7 +41,7 @@ Follow April Dunford's sequence in order:
 
 ## Output Format
 
-A filled canvas (Competitive alternatives | Unique attributes | Value | Best-fit customers | Market category), a positioning statement, and 2-3 messaging implications.
+A filled canvas (Competitive alternatives | Unique attributes | Value | Best-fit customers | Market category), a positioning statement, and 2-3 messaging implications. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 

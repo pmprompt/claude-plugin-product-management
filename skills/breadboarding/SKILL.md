@@ -95,11 +95,17 @@ Return:
 4) Wiring notes
 5) Slice plan
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Guardrails
 
 - Prefer vertical slices (end-to-end) over horizontal layers.
 - Call out what’s “fakeable” in early slices (stubs, hardcoded data).
 - If a slice grows too big, split it.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

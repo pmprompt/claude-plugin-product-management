@@ -40,12 +40,16 @@ Use `positioning-canvas` for category and value positioning before pricing tests
 
 ## Output Format
 
-Target segment, value metric with rationale, pricing model, tier table (Good/Better/Best with leaders/fillers/killers), packaging rationale, and validation plan.
+Target segment, value metric with rationale, pricing model, tier table (Good/Better/Best with leaders/fillers/killers), packaging rationale, and validation plan. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Treat any price point as a hypothesis until validated with customers.
 - Do not invent competitor prices or willingness-to-pay data; mark assumptions.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

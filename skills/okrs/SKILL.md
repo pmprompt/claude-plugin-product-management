@@ -37,7 +37,7 @@ Use `opportunity-solution-trees` to discover the outcome, and `shaping` to frame
 
 ## Output Format
 
-For each objective: Objective, 2-3 Key Results with baseline -> target, owner only if supplied, separate initiatives, confidence, and dependencies. End with cadence and pitfalls to watch.
+For each objective: Objective, 2-3 Key Results with baseline -> target, owner only if supplied, separate initiatives, confidence, and dependencies. End with cadence and pitfalls to watch. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 

@@ -39,13 +39,17 @@ Use `stakeholder-update-generator` for written updates after the conversation, a
 
 ## Output Format
 
-A conversation plan: quadrant diagnosis, situation-behavior-impact statement, opening question, anticipated reactions, next steps, and follow-up date.
+A conversation plan: quadrant diagnosis, situation-behavior-impact statement, opening question, anticipated reactions, next steps, and follow-up date. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Focus on behavior and impact, not personality or unchangeable traits.
 - Do not advise venting, public criticism, or saving feedback for the annual review.
 - Do not invent examples or performance incidents; use only supplied facts.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

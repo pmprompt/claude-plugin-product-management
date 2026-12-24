@@ -38,12 +38,16 @@ Use `prd-writer` for implementation-focused requirements after the PR/FAQ, and `
 
 ## Output Format
 
-A future-dated press release, external FAQ, internal FAQ, and a short list of risky assumptions to validate. If the user wants another format such as a customer-focused PRD, adapt the sections.
+A future-dated press release, external FAQ, internal FAQ, and a short list of risky assumptions to validate. If the user wants another format such as a customer-focused PRD, adapt the sections. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Do not present hypothetical quotes or dates as real; label them as draft.
 - Do not invent customer evidence or numbers; ask or mark placeholders.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete
