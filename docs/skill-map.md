@@ -33,7 +33,8 @@ Use this map to choose the right skill and understand what each one produces.
 | `breadboarding` | Journey, UI affordances, system responsibilities, slices | `shaping`, `prd-writer` |
 | `working-backwards` | Future-dated press release, external FAQ, internal FAQ | `prd-writer` |
 | `prd-writer` | PRD with requirements, acceptance criteria, open decisions | `review-spec`, `shaping`, `working-backwards`, `user-stories` |
-| `review-spec` | Ready / Ready with caveats / Blocked verdict with evidence | `prd-writer` for rewrites, `red-team` for deeper critique |
+| `review-spec` | Ready / Ready with caveats / Blocked verdict with evidence | `prd-writer` for rewrites, `propose-rule` to capture settled decisions, `red-team` for deeper critique |
+| `propose-rule` | Scoped Team rule or Playbook card with rationale, source, and target snippet | `review-spec`, `prd-writer`, `agent-spec-generator` |
 | `agent-spec-generator` | 15-section AI agent spec with autonomy and guardrails | `ai-ship-bar`, `prd-writer`, `breadboarding` |
 | `ai-ship-bar` | Measurable AI feature quality bar and eval plan | `agent-spec-generator`, `trustworthy-experiments`, `ab-test-designer` |
 
