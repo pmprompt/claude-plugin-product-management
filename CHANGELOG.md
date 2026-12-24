@@ -4,6 +4,9 @@ All notable changes to this Claude plugin will be documented here.
 
 ## [Unreleased]
 
+### Added
+- `propose-rule` skill turns a product correction or decision from chat into a scoped, shareable team rule with rationale, source, and target location (`AGENTS.md`, `CLAUDE.md`, or `.claude/rules/`).
+
 ## [0.8.0] - 2026-12-23
 
 ### Added
