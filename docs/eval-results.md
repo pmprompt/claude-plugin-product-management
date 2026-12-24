@@ -12,7 +12,7 @@ Results are published here as we run model-backed evaluations against a no-plugi
 - Baseline arm: empty isolated workspace, no plugin skills
 - Isolation: temporary `CODEX_HOME` with only credentials; no user plugins/skills config
 - Runs: 1 per arm per case (6 native Claude Code eval prompts reused verbatim; 12 runs total)
-- Scope: pilot of the 6 native behavior/routing cases, not the 78 human-review cases in `evals/product-management/cases.jsonl`. Single-run pilot; not statistical evidence of overall superiority.
+- Scope: pilot of the 6 native behavior/routing cases, not the 79 human-review cases in `evals/product-management/cases.jsonl`. Single-run pilot; not statistical evidence of overall superiority.
 
 | Case | Grader(s) | Baseline arm | Plugin arm | Notes |
 |---|---|---|---|---|
