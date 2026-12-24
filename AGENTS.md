@@ -20,8 +20,25 @@ Standards for agents (and humans) working in this repository.
 ## Workflow
 
 1. Make changes in a branch.
-2. Validate manifests, skill/command frontmatter, README skill table, and docs:
+2. Validate manifests, agent/skill/command frontmatter, connectors, output contracts, README skill table, and docs:
    - `python3 scripts/validate_repo.py` (requires `pyyaml`)
 3. Check eval coverage:
    - `python3 evals/product-management/check_cases.py`
-4. Update `CHANGELOG.md` for user-facing changes.
+4. Check the plugin manifest and build release packages:
+   - `claude plugin validate --strict .`
+   - `python3 scripts/package.py --output-dir dist`
+5. Update `CHANGELOG.md` for user-facing changes.
+
+## Directories and key files
+
+- `.claude-plugin/` — Claude plugin and marketplace metadata
+- `.codex-plugin/` — Codex plugin manifest
+- `.agents/plugins/` — Codex marketplace metadata
+- `plugin.json` — portable Agent Plugins manifest (ChatGPT/Codex)
+- `.mcp.json` / `CONNECTORS.md` — optional connector configuration and tool-agnostic connector guidance
+- `skills/` — skill folders with `SKILL.md`, `references/template.md`, and `references/example.md`
+- `commands/` — workflow commands chaining skills
+- `agents/` — specialist agents (for example `red-team`)
+- `docs/` — authoring, commands, skill map, landscape, publishing, and eval results
+- `evals/` — eval cases, rubric, routing evals, and coverage checks
+- `scripts/` — validation, release, and packaging scripts

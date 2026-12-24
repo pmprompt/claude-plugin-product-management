@@ -37,7 +37,7 @@ Use `product-led-growth` to design activation after measuring fit, and `jobs-to-
 
 ## Output Format
 
-Survey design (audience, screener, questions), sample plan, scoring method, segmentation table, and roadmap recommendations.
+Survey design (audience, screener, questions), sample plan, scoring method, segmentation table, and roadmap recommendations. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 

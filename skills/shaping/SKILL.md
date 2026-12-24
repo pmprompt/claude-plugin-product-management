@@ -102,11 +102,17 @@ Return:
 2) A short “Open questions” list
 3) A suggested next step (“breadboard”, “slice”, or “validate assumptions first”)
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Guardrails
 
 - Don’t pretend we know numbers we don’t have.
 - Avoid scope creep: if it doesn’t fit the appetite, move it to rabbit holes.
 - Keep language professional and shareable.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

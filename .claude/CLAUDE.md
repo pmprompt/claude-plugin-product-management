@@ -13,11 +13,14 @@ This repository is a **Claude plugin** that packages product management skills.
 - `.claude-plugin/` — Claude plugin and marketplace metadata
 - `.codex-plugin/` — Codex plugin manifest
 - `.agents/plugins/` — Codex marketplace metadata
-- `skills/` — skill folders containing `SKILL.md`
+- `plugin.json` — portable Agent Plugins manifest (ChatGPT/Codex)
+- `.mcp.json` and `CONNECTORS.md` — optional remote MCP servers and tool-agnostic connector guidance
+- `skills/` — skill folders containing `SKILL.md` plus output-contract `references/template.md` and `references/example.md`
 - `commands/` — workflow command prompts chaining skills
-- `docs/` — contributor and command documentation
-- `evals/` — eval cases, rubric, and coverage checks
-- `scripts/` — repository validation scripts
+- `agents/` — specialist agents (e.g. `red-team`)
+- `docs/` — contributor, commands, skill map, landscape, publishing, and eval documentation
+- `evals/` — eval cases, rubric, routing evals, and coverage checks
+- `scripts/` — repository validation, release, and packaging scripts
 
 ## Style guidelines for skills
 

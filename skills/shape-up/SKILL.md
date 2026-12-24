@@ -40,7 +40,7 @@ Use `shaping` to explore and choose a shape before writing a Shape Up pitch, and
 
 ## Output Format
 
-A Shape Up pitch with the five sections, an appetite, rabbit holes, no-gos, and a short "what happens if it doesn't ship" note.
+A Shape Up pitch with the five sections, an appetite, rabbit holes, no-gos, and a short "what happens if it doesn't ship" note. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 

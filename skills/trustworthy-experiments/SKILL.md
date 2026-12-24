@@ -43,7 +43,7 @@ Use `ab-test-designer` for a focused A/B test design, and `ai-ship-bar` for offl
 
 ## Output Format
 
-Return: **Decision and assumption**, **Experiment design** (unit, population, variants), **Metrics** (OEC, secondary, guardrails), **Sample size and duration** (inputs and calculation), **Pre-registered analysis plan**, **Risks and validity checks**, **Result interpretation** (when data is supplied), and **Recommendation**.
+Return: **Decision and assumption**, **Experiment design** (unit, population, variants), **Metrics** (OEC, secondary, guardrails), **Sample size and duration** (inputs and calculation), **Pre-registered analysis plan**, **Risks and validity checks**, **Result interpretation** (when data is supplied), and **Recommendation**. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 

@@ -13,6 +13,7 @@ MANIFESTS = [
     ".claude-plugin/plugin.json",
     ".claude-plugin/marketplace.json",
     ".codex-plugin/plugin.json",
+    "plugin.json",
     ".agents/plugins/marketplace.json",
 ]
 COMMAND_NAMES = sorted(p.stem for p in (ROOT / "commands").glob("*.md"))
@@ -149,6 +150,79 @@ for path in sorted((ROOT / "skills").glob("*/references/*.md")):
     if len(lines) > 100 and "## Contents" not in "\n".join(lines[:20]):
         fail(f"{path.relative_to(ROOT)}: reference file over 100 lines needs a '## Contents' TOC")
 
+# Output contracts: every skill ships a template and a synthetic example, linked from SKILL.md.
+for skill_dir in sorted(p for p in (ROOT / "skills").iterdir() if p.is_dir()):
+    skill_text = (skill_dir / "SKILL.md").read_text(encoding="utf-8")
+    template = skill_dir / "references" / "template.md"
+    example = skill_dir / "references" / "example.md"
+    if not template.exists():
+        fail(f"{skill_dir.relative_to(ROOT)}: missing references/template.md")
+    else:
+        template_text = template.read_text(encoding="utf-8")
+        if "references/template.md" not in skill_text:
+            fail(f"{skill_dir.relative_to(ROOT)}/SKILL.md: does not link references/template.md")
+        if len(re.findall(r"^#{2,3} ", template_text, re.MULTILINE)) < 2:
+            fail(f"{template.relative_to(ROOT)}: output contract needs at least two markdown section headings")
+        if len(template_text.strip()) < 120:
+            fail(f"{template.relative_to(ROOT)}: template is too short to be a useful output contract")
+    if not example.exists():
+        fail(f"{skill_dir.relative_to(ROOT)}: missing references/example.md")
+    else:
+        example_text = example.read_text(encoding="utf-8")
+        if "references/example.md" not in skill_text:
+            fail(f"{skill_dir.relative_to(ROOT)}/SKILL.md: does not link references/example.md")
+        if "synthetic" not in example_text.lower():
+            fail(f"{example.relative_to(ROOT)}: worked example must be labeled synthetic")
+        if len(example_text.strip()) < 80:
+            fail(f"{example.relative_to(ROOT)}: worked example is too short to demonstrate the output")
+
+# Connectors and MCP configuration.
+connectors = ROOT / "CONNECTORS.md"
+if not connectors.exists() or len(connectors.read_text(encoding="utf-8").strip()) < 120:
+    fail("CONNECTORS.md: missing or too short")
+mcp_path = ROOT / ".mcp.json"
+if not mcp_path.exists():
+    fail(".mcp.json: missing")
+else:
+    try:
+        mcp = json.loads(mcp_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        fail(f".mcp.json: invalid JSON ({exc})")
+        mcp = {}
+    servers = mcp.get("mcpServers") if isinstance(mcp, dict) else None
+    if not isinstance(servers, dict) or not servers:
+        fail(".mcp.json: must contain a non-empty mcpServers object")
+    else:
+        for name, server in servers.items():
+            if not isinstance(server, dict):
+                fail(f".mcp.json: server {name!r} must be an object")
+                continue
+            if server.get("type") not in {"http", "sse", "ws"}:
+                fail(f".mcp.json: server {name!r} must set type to http, sse, or ws")
+            url = server.get("url")
+            if not isinstance(url, str) or not (url == "" or url.startswith(("https://", "wss://"))):
+                fail(f".mcp.json: server {name!r} must use an absolute https/wss URL")
+
+# Agents: strict frontmatter, name matches file, description present.
+agent_names = []
+for path in sorted((ROOT / "agents").glob("*.md")):
+    data, text = frontmatter(path)
+    if data is None:
+        continue
+    name = data.get("name")
+    if name != path.stem or not isinstance(name, str) or not SKILL_NAME.fullmatch(name):
+        fail(f"{path.relative_to(ROOT)}: agent name {name!r} must match file stem and be kebab-case")
+    description = data.get("description")
+    if not isinstance(description, str) or not description.strip():
+        fail(f"{path.relative_to(ROOT)}: missing non-empty description")
+    elif len(description) > 1024:
+        fail(f"{path.relative_to(ROOT)}: description is {len(description)} chars (max 1024)")
+    agent_names.append(path.stem)
+    check_links(path)
+
+if not agent_names:
+    fail("no agents/*.md files found")
+
 # Commands: strict YAML, description and argument-hint present.
 for path in sorted((ROOT / "commands").glob("*.md")):
     data, _ = frontmatter(path)
@@ -203,5 +277,6 @@ if errors:
 
 print(
     f"OK: {len(MANIFESTS)} manifests, {len(skills)} skills, "
-    f"{len(COMMAND_NAMES)} commands, README table, docs, and links validated"
+    f"{len(COMMAND_NAMES)} commands, {len(agent_names)} agents, "
+    f"connectors, output contracts, README table, docs, and links validated"
 )

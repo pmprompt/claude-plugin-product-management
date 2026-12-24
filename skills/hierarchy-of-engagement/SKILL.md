@@ -44,10 +44,16 @@ Apply Sarah Tavel's three levels in order:
 
 A table: Level | Mechanism | Proposed change | Metric | Experiment. End with the recommended core action and North Star metric.
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Guardrails
 
 - Ground the core action in the product's actual value; do not confuse vanity activity with value.
 - Do not invent retention or usage baselines; mark them for measurement.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

@@ -42,10 +42,16 @@ Apply Sarah Tavel's hierarchy:
 
 An assessment covering initial market, seed side and tactic, liquidity metrics, tipping loop, and defensibility risks with mitigations.
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Guardrails
 
 - Do not assume both sides arrive at once; always name the constrained market and seed side.
 - Do not invent GMV, take rate, or fill rates; ask or mark unknown.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

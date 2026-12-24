@@ -38,13 +38,17 @@ Use `hierarchy-of-engagement` for retention strategy, and `growth-loops` before 
 
 ## Output Format
 
-A Hooked loop table: Trigger (external/internal) | Action | Variable reward | Investment; plus measures, ethics guardrails, and experiment ideas.
+A Hooked loop table: Trigger (external/internal) | Action | Variable reward | Investment; plus measures, ethics guardrails, and experiment ideas. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Do not design compulsive loops for decisions users should make deliberately.
 - Do not add notification dependence; the goal is internal triggers, not louder pushes.
 - Do not invent behavioral data.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

@@ -40,10 +40,16 @@ Use `product-led-growth` for the self-serve motion, and `pmf-survey` to confirm 
 
 A text loop diagram (Input -> Action -> Output -> Re-entry), a table of candidates with fit and bottleneck, and a first-investment recommendation with leading metrics.
 
+Use [references/template.md](references/template.md) as the default structure.
+
 ## Guardrails
 
 - Do not call a paid channel a growth loop unless its output genuinely re-enters as input.
 - Do not invent CAC, virality coefficients, or conversion numbers; label assumptions.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

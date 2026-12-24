@@ -42,7 +42,7 @@ Use `opportunity-solution-trees` after JTBD research to connect opportunities to
 
 ## Output Format
 
-For interview prep: a short guide with timeline stages, example questions, probes, and what not to ask. For synthesis: job statement(s), a forces table with evidence quotes only if supplied, competing alternatives, and recommended actions.
+For interview prep: a short guide with timeline stages, example questions, probes, and what not to ask. For synthesis: job statement(s), a forces table with evidence quotes only if supplied, competing alternatives, and recommended actions. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 

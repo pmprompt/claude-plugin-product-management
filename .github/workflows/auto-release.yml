@@ -43,6 +43,10 @@ jobs:
           TAG: ${{ steps.check.outputs.tag }}
         run: python3 scripts/release.py validate --tag "$TAG" --notes-file "$RUNNER_TEMP/release-notes.md"
 
+      - name: Build release packages
+        if: steps.check.outputs.exists == 'false'
+        run: python3 scripts/package.py --output-dir dist
+
       - name: Publish GitHub Release
         if: steps.check.outputs.exists == 'false'
         env:
@@ -52,4 +56,5 @@ jobs:
           gh release create "$TAG" \
             --target "$GITHUB_SHA" \
             --title "$TAG" \
-            --notes-file "$RUNNER_TEMP/release-notes.md"
+            --notes-file "$RUNNER_TEMP/release-notes.md" \
+            dist/pmprompt-*.zip

@@ -45,13 +45,17 @@ If the user is not in B2B or the product has no real choice or market shift, say
 
 ## Output Format
 
-A 5-part outline with a drafted opening (headline slide plus the first 2-3 slides) and evidence to gather. Label hypotheses about the shift.
+A 5-part outline with a drafted opening (headline slide plus the first 2-3 slides) and evidence to gather. Label hypotheses about the shift. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Do not fabricate market trends, customer stories, or statistics; mark unverified claims.
 - Do not lead with product features or "we're better than X."
 - Keep the buyer or customer as the hero, not your company.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete

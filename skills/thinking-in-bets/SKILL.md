@@ -37,12 +37,16 @@ Use `trustworthy-experiments` to test a bet, and `radical-candor` for feedback c
 
 ## Output Format
 
-A decision review: decision statement, information available at the time, options and probabilities, what actually happened, luck vs skill, and process improvements. For forward-looking decisions: a bet memo with options, probabilities, expected value, and kill criteria.
+A decision review: decision statement, information available at the time, options and probabilities, what actually happened, luck vs skill, and process improvements. For forward-looking decisions: a bet memo with options, probabilities, expected value, and kill criteria. Use [references/template.md](references/template.md) as the default structure.
 
 ## Guardrails
 
 - Do not use hindsight to call a past decision "bad" when it was sound given the information available.
 - Do not invent probabilities or facts; use ranges and label assumptions.
+
+## Example
+
+See [references/example.md](references/example.md) for a synthetic worked example.
 
 ## Checklist
 - [ ] Every section in Output Format is complete
