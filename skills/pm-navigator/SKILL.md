@@ -20,11 +20,11 @@ Help the user find the right skill and the first useful prompt, without doing th
 - The request is unrelated to product management — say so and answer normally
 
 ## Related Skills
-This skill routes to every skill in the library. Use the routing table below and link to [CONNECTORS.md](../../CONNECTORS.md) when a task needs live data.
+This skill routes to every skill in the library. Use the routing table below and link to `CONNECTORS.md` when a task needs live data.
 
 ## Process
 1. **Understand the situation.** Extract the job to be done, product stage, deliverable, and constraints from what the user wrote. If two very different routes are plausible, ask one clarifying question; otherwise proceed.
-2. **Check whether connectors matter.** If the task needs current roadmap, ticket, analytics, or feedback data, note which connector category would supply it (see [CONNECTORS.md](../../CONNECTORS.md)). Do not promise access to tools that are not connected.
+2. **Check whether connectors matter.** If the task needs current roadmap, ticket, analytics, or feedback data, note which connector category would supply it (see `CONNECTORS.md`). Do not promise access to tools that are not connected.
 3. **Match to skills.** Use the routing table to choose one primary skill. If the work truly spans several steps, propose a short sequence of 2-4 skills with one clear next step; do not dump the entire catalog.
 4. **Give the first prompt.** Provide a ready-to-paste prompt or input checklist for the first skill, using only details the user supplied plus clearly marked placeholders.
 5. **Hand off.** Name the expected artifact, what the skill will ask for, and the natural next skill after that.

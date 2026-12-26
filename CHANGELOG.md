@@ -7,6 +7,13 @@ All notable changes to this Claude plugin will be documented here.
 ### Added
 - `propose-rule` skill turns a product correction or decision from chat into a scoped, shareable team rule with rationale, source, and target location (`AGENTS.md`, `CLAUDE.md`, or `.claude/rules/`).
 
+### Changed
+- README documents Skills CLI installs for OpenCode, Cursor, and other agents, including project vs. global scope (`-g`), `-a <agent>`, verification, and the difference between skills-only and full plugin installs.
+
+### Fixed
+- Removed relative `CONNECTORS.md` links from skill files so links no longer break in skills-only installs (Skills CLI, Claude Skills starter pack, and Codex skills ZIP).
+- `scripts/validate_repo.py` now rejects relative links that escape a skill folder, preventing skills-only install breakage.
+
 ## [0.8.0] - 2026-12-23
 
 ### Added

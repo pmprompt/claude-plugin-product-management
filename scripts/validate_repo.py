@@ -81,6 +81,26 @@ def check_links(path):
             fail(f"{path.relative_to(ROOT)}: broken relative link {target!r}")
 
 
+def check_skill_links(path):
+    """Relative links in a skill must stay inside its folder so skills-only installs work."""
+    text = path.read_text(encoding="utf-8")
+    skill_dir = ROOT / "skills" / path.relative_to(ROOT / "skills").parts[0]
+    for match in LINK.finditer(text):
+        target = match.group(1).strip().split()[0].strip("<>")
+        if target.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        target = target.split("#", 1)[0]
+        if not target:
+            continue
+        resolved = (path.parent / target).resolve()
+        if not resolved.is_relative_to(skill_dir):
+            fail(
+                f"{path.relative_to(ROOT)}: relative link {target!r} escapes the skill folder "
+                "(breaks skills-only installs)"
+            )
+    check_links(path)
+
+
 # Manifests: valid JSON, matching versions.
 versions = {}
 for name in MANIFESTS:
@@ -138,14 +158,14 @@ for path in sorted((ROOT / "skills").glob("*/SKILL.md")):
         if required not in present:
             fail(f"{path.relative_to(ROOT)}: missing required section '## {required}'")
     skills[folder] = description
-    check_links(path)
+    check_skill_links(path)
 
 if not skills:
     fail("no skills/*/SKILL.md files found")
 
 # Reference files: links resolve, and long files include a table of contents.
 for path in sorted((ROOT / "skills").glob("*/references/*.md")):
-    check_links(path)
+    check_skill_links(path)
     lines = path.read_text(encoding="utf-8").splitlines()
     if len(lines) > 100 and "## Contents" not in "\n".join(lines[:20]):
         fail(f"{path.relative_to(ROOT)}: reference file over 100 lines needs a '## Contents' TOC")

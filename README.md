@@ -1,8 +1,8 @@
 # PM Prompt plugin for product managers
 
-A free, open-source product management plugin for Claude Code, Cowork, Codex, and ChatGPT.
+A free, open-source product management plugin for Claude Code, Cowork, Codex, and ChatGPT. The same skills install into Cursor, OpenCode, and other agents with the Skills CLI.
 
-**Try it first:** Attach a brief, ticket, or prototype and ask, “Is this ready for engineering? Show me what’s still undecided and what can proceed.” In Claude, use `/pmprompt:review-spec`; in Codex, ask for the PM Prompt `review-spec` skill. The review works without a PM Prompt account or connected tracker.
+**Try it first:** Attach a brief, ticket, or prototype and ask, “Is this ready for engineering? Show me what’s still undecided and what can proceed.” In Claude, use `/pmprompt:review-spec`; in Codex, Cursor, OpenCode, or another agent, ask for the PM Prompt `review-spec` skill. The review works without a PM Prompt account or connected tracker.
 
 For example, if a ticket says only admins can invite teammates but the prototype shows Invite to everyone, the review flags the permission decision, cites both sources, and tells engineering which agreed work can start.
 
@@ -59,13 +59,25 @@ In [Claude Plugins](https://claude.com/plugins), choose **Add → Add marketplac
 
 If you use Claude web/desktop Skills instead of the plugin, download `pmprompt-claude-skills-vX.Y.Z.zip` from the [latest release](https://github.com/pmprompt/claude-plugin-product-management/releases/latest). It contains one ZIP per skill; upload them under **Settings → Capabilities → Skills**.
 
-### Skills CLI
+### Skills CLI (OpenCode, Cursor, and other agents)
 
-If you just want the **skills**, you can install them directly via the Skills CLI:
+Install all 39 skills directly with the Skills CLI. By default it writes standard `SKILL.md` files into `.agents/skills/` in the current project, which OpenCode, Cursor, and Codex all read:
 
 ```bash
 npx skills add pmprompt/claude-plugin-product-management
 ```
+
+To install once for every project, add `-g` (writes to `~/.agents/skills/`). To target a specific agent, add `-a opencode` or `-a cursor`:
+
+```bash
+npx skills add pmprompt/claude-plugin-product-management -g
+npx skills add pmprompt/claude-plugin-product-management -a opencode
+npx skills add pmprompt/claude-plugin-product-management -a cursor
+```
+
+Skills CLI installs contain the skills and their `references/` templates and examples. The `/pmprompt:*` workflow commands, `red-team` agent, and `.mcp.json` connector setup ship only with the Claude Code and Codex plugin installs.
+
+Verify by starting a new session in the project and asking for the `review-spec` skill (in OpenCode, use `@review-spec`). OpenCode also scans `.opencode/skills/` and `.claude/skills/`; Cursor also reads `.cursor/skills/` and `.claude/skills/`.
 
 Browse the directory: https://skills.sh
 

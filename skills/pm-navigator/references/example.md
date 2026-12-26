@@ -24,7 +24,7 @@ Review our activation metrics for the last 8 weeks. Activation definition: [past
 - Activation definition, time window, baseline/target, recent launches, and any segment breakdown
 
 ## Connector needed (optional)
-- `~~product analytics` if you want the skill to pull metrics directly. See `CONNECTORS.md` at the plugin root.
+- `~~product analytics` if you want the skill to pull metrics directly. See `CONNECTORS.md` in the plugin repository.
 
 ## Next step after that
 - `trustworthy-experiments` if a specific change is worth testing; `jobs-to-be-done` or `opportunity-solution-trees` if the data points to a user problem
