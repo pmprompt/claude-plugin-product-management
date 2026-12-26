@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pmprompt",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Product management skills for Claude, ChatGPT, and Codex: spec review, PRDs, roadmaps, discovery, prioritization, positioning, experiments, and AI product specs.",
   "author": {
     "name": "pmprompt",
